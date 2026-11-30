@@ -35,12 +35,42 @@
   let currentChar = null;
   let currentDir = 'center';
   let frames = [];
+
+  const preloadCache = new Set();
+  function preloadImage(src) {
+    if (!src || preloadCache.has(src)) return;
+    preloadCache.add(src);
+    const img = new Image();
+    img.src = src;
+  }
   let index = 0;
   let timer = null;
   let playing = false;
 
   function animationsForChar(ch) {
     return manifest.animations.filter(a => a.character === ch);
+  }
+
+  function preloadAnimation(anim) {
+    for (const f of anim.frames) {
+      preloadImage(f.center);
+      preloadImage(f.left);
+      preloadImage(f.right);
+    }
+  }
+
+  function preloadCharacter(ch) {
+    const anims = animationsForChar(ch);
+    let i = 0;
+    function batch() {
+      const start = i;
+      while (i < anims.length && i - start < 2) {
+        preloadAnimation(anims[i]);
+        i++;
+      }
+      if (i < anims.length) setTimeout(batch, 100);
+    }
+    batch();
   }
 
   function populateCharSelect() {
@@ -101,6 +131,7 @@
     currentChar = anim.character;
     charSelect.value = currentChar;
     updateTitle(currentChar);
+    preloadAnimation(anim);
     currentDir = chosen;
     frames = buildEntries(anim, chosen);
     index = 0;
@@ -181,6 +212,7 @@
   currentChar = defaultChar;
   updateTitle(defaultChar);
   populateAnimSelect(defaultChar);
+  preloadCharacter(defaultChar);
   const defaultAnim = animationsForChar(defaultChar).find(a => a.id.endsWith('200')) || animationsForChar(defaultChar)[0];
   animSelect.value = defaultAnim.id;
   loadAnimation(animSelect.value, dirSelect.value, defaultChar);
@@ -189,6 +221,7 @@
     currentChar = charSelect.value;
     updateTitle(currentChar);
     populateAnimSelect(currentChar);
+    preloadCharacter(currentChar);
     const first = animationsForChar(currentChar)[0];
     animSelect.value = first.id;
     loadAnimation(first.id, dirSelect.value, currentChar);
