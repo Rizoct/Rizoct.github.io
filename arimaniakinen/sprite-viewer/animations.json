@@ -1,0 +1,4389 @@
+{
+  "generatedAt": "2026-11-30T02:44:19.409Z",
+  "characters": [
+    "agnes_tachyon",
+    "air_groove"
+  ],
+  "animations": [
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc001A",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc001A_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc001A_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc001A_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc001A_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc001A_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc001A_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc001A_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc001A_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc001A_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc100",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc100_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc100_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc100_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc100_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc100_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc100_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc100_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc100_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc100_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc100_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc100_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc100_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc101",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc101_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc101_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc101_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc101_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc101_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc101_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc101_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc101_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc101_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc101_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc101_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc101_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc101_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc101_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc101_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc101_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc101_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc101_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc102",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc102_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc102_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc102_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc102_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc102_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc102_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc102_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc102_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc102_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc102_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc102_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc102_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc102_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc102_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc102_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc102_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc102_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc102_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc110",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc110_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc110_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc110_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc110_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc110_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc110_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc111",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc111_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc111_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc111_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc111_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc111_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc111_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc111_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc111_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc111_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc111_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc111_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc111_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc111_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc111_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc111_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc111_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc111_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc111_05r.png.png"
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/agnes_tachyon/agtc111_06.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc111_06l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc111_06r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc112",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc112_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc112_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc112_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc112_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc112_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc112_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc113",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc113_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc113_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc113_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc113_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc113_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc113_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc120",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc120_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc120_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc120_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc120_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc120_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc120_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc121",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc121_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc121_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc121_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc130",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc130_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc130_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc130_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc131",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc131_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc131_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc131_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc132",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc132_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc132_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc132_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc133",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc133_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc133_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc133_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc138",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc138_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc138_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc138_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc138_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc138_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc138_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc138_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc138_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc138_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc138_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc138_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc138_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc139",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc139_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc139_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc139_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc139_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc139_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc139_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc139_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc139_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc139_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc150",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc150_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc150_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc150_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc151",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc151_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc151_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc151_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc152",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc152_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc152_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc152_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc153",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc153_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc153_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc153_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc160",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc160_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc160_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc160_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc160_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc160_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc160_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc160_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc160_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc160_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc160_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc160_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc160_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc161",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc161_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc161_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc161_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc161_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc161_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc161_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc161_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc161_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc161_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc161_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc161_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc161_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc162",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc162_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc162_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc162_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc162_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc162_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc162_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc162_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc162_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc162_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc162_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc162_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc162_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc162_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc162_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc162_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc162_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc162_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc162_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc163",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc163_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc163_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc163_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc163_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc163_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc163_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc163_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc163_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc163_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc163_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc163_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc163_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc164",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc164_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc164_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc164_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc164_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc164_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc164_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc200",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc200_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc200_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc200_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc200_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc200_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc200_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc200_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc200_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc200_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc200_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc200_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc200_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc200_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc200_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc200_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc200_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc200_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc200_05r.png.png"
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/agnes_tachyon/agtc200_06.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc200_06l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc200_06r.png.png"
+        },
+        {
+          "frame": "07",
+          "center": "assets/sprites/agnes_tachyon/agtc200_07.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc200_07l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc200_07r.png.png"
+        },
+        {
+          "frame": "08",
+          "center": "assets/sprites/agnes_tachyon/agtc200_08.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc200_08l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc200_08r.png.png"
+        },
+        {
+          "frame": "09",
+          "center": "assets/sprites/agnes_tachyon/agtc200_09.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc200_09l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc200_09r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc202",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc202_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc202_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc202_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc202_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc202_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc202_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc202_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc202_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc202_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc203",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc203_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc203_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc203_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc203_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc203_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc203_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc203_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc203_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc203_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc203_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc203_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc203_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc210",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc210_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc210_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc210_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc210_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc210_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc210_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc210_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc210_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc210_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc210_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc210_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc210_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc300",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc300_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc300_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc300_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc300_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc300_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc300_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc300_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc300_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc300_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc300_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc300_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc300_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc300_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc300_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc300_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc300_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc300_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc300_05r.png.png"
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/agnes_tachyon/agtc300_06.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc300_06l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc300_06r.png.png"
+        },
+        {
+          "frame": "07",
+          "center": "assets/sprites/agnes_tachyon/agtc300_07.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc300_07l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc300_07r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc310",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc310_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc310_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc310_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc310_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc310_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc310_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc320",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc320_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc320_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc320_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc320_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc320_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc320_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc320_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc320_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc320_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc320_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc320_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc320_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc320_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc320_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc320_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc320_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc320_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc320_05r.png.png"
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/agnes_tachyon/agtc320_06.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc320_06l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc320_06r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc330",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc330_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc330_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc330_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc330_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc330_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc330_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc330_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc330_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc330_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc340",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc340_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc340_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc340_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc341",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc341_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc341_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc341_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc350",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc350_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc350_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc350_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc350_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc350_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc350_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc350_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc350_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc350_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc350_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc350_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc350_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc360",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc360_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc360_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc360_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc360_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc360_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc360_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc360_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc360_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc360_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc360_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc360_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc360_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc360_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc360_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc360_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc360_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc360_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc360_05r.png.png"
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/agnes_tachyon/agtc360_06.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc360_06l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc360_06r.png.png"
+        },
+        {
+          "frame": "07",
+          "center": "assets/sprites/agnes_tachyon/agtc360_07.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc360_07l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc360_07r.png.png"
+        },
+        {
+          "frame": "08",
+          "center": "assets/sprites/agnes_tachyon/agtc360_08.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc360_08l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc360_08r.png.png"
+        },
+        {
+          "frame": "09",
+          "center": "assets/sprites/agnes_tachyon/agtc360_09.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc360_09l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc360_09r.png.png"
+        },
+        {
+          "frame": "10",
+          "center": "assets/sprites/agnes_tachyon/agtc360_10.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc360_10l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc360_10r.png.png"
+        },
+        {
+          "frame": "11",
+          "center": "assets/sprites/agnes_tachyon/agtc360_11.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc360_11l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc360_11r.png.png"
+        },
+        {
+          "frame": "12",
+          "center": "assets/sprites/agnes_tachyon/agtc360_12.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc360_12l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc360_12r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc361",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc361_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc361_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc361_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc361_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc361_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc361_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc362",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc362_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc362_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc362_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc362_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc362_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc362_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc363",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc363_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc363_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc363_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc363_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc363_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc363_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc500",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc500_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc500_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc500_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc500_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc500_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc500_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc500_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc500_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc500_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc500_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc500_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc500_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc510",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc510_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc510_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc510_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc510_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc510_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc510_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc510_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc510_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc510_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc510_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc510_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc510_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc510_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc510_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc510_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc510_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc510_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc510_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc520",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc520_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc520_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc520_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc520_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc520_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc520_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc520_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc520_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc520_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc530",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc530_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc530_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc530_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc530_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc530_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc530_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc540",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc540_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc540_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc540_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc540_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc540_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc540_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc550",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc550_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc550_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc550_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc550_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc550_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc550_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc550_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc550_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc550_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc550_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc550_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc550_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc600",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc600_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc600_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc600_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc600_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc600_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc600_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc600_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc600_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc600_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc600_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc600_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc600_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc600_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc600_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc600_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc600_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc600_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc600_05r.png.png"
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/agnes_tachyon/agtc600_06.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc600_06l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc600_06r.png.png"
+        },
+        {
+          "frame": "07",
+          "center": "assets/sprites/agnes_tachyon/agtc600_07.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc600_07l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc600_07r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc601",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc601_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc601_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc601_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc601_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc601_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc601_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc601_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc601_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc601_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc601_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc601_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc601_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc601_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc601_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc601_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc601_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc601_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc601_05r.png.png"
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/agnes_tachyon/agtc601_06.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc601_06l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc601_06r.png.png"
+        },
+        {
+          "frame": "07",
+          "center": "assets/sprites/agnes_tachyon/agtc601_07.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc601_07l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc601_07r.png.png"
+        },
+        {
+          "frame": "08",
+          "center": "assets/sprites/agnes_tachyon/agtc601_08.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc601_08l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc601_08r.png.png"
+        },
+        {
+          "frame": "09",
+          "center": "assets/sprites/agnes_tachyon/agtc601_09.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc601_09l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc601_09r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc602",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc602_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc602_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc602_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc602_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc602_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc602_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc602_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc602_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc602_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc700",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc700_00.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc700_01.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc700_02.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc700_03.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc700_04.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc700_05.png.png",
+          "left": null,
+          "right": null
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc701",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc701_00.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc701_01.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc701_02.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc701_03.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc701_04.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc701_05.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/agnes_tachyon/agtc701_06.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "07",
+          "center": "assets/sprites/agnes_tachyon/agtc701_07.png.png",
+          "left": null,
+          "right": null
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc703",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc703_00.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc703_01.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc703_02.png.png",
+          "left": null,
+          "right": null
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc704",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc704_00.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc704_01.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc704_02.png.png",
+          "left": null,
+          "right": null
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc706",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc706_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc706_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc706_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc706_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc706_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc706_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc706_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc706_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc706_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc706_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc706_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc706_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc706_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc706_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc706_04r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc707",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc707_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc707_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc707_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc707_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc707_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc707_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc707_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc707_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc707_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc730",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc730_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc730_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc730_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc730_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc730_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc730_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc730_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc730_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc730_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc730_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc730_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc730_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc800",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc800_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc800_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc800_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc800_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc800_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc800_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc800_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc800_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc800_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc800_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc800_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc800_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc801",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc801_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc801_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc801_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc801_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc801_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc801_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc801_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc801_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc801_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc801_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc801_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc801_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc801_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc801_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc801_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc801_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc801_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc801_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc802",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc802_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc802_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc802_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc802_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc802_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc802_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc802_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc802_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc802_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc802_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc802_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc802_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc810",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc810_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc810_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc810_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc811",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc811_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc811_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc811_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc812",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc812_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc812_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc812_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc813",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc813_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc813_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc813_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc820",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc820_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc820_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc820_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc820_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc820_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc820_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc821",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc821_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc821_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc821_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc821_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc821_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc821_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc822",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc822_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc822_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc822_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc822_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc822_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc822_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc823",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc823_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc823_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc823_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc823_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc823_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc823_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc824",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc824_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc824_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc824_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc830",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc830_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc830_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc830_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc830_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc830_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc830_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc830_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc830_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc830_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc840",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc840_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc840_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc840_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc840_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc840_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc840_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc840_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc840_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc840_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc850",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc850_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc850_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc850_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc850_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc850_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc850_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc850_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc850_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc850_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc850_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc850_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc850_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc860",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc860_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc860_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc860_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc860_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc860_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc860_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc860_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc860_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc860_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc860_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc860_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc860_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc870",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc870_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc870_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc870_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc870_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc870_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc870_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc880",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc880_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc880_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc880_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc880_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc880_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc880_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc900",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc900_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc900_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc900_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc900_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc900_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc900_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc900_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc900_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc900_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc900_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc900_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc900_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc900_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc900_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc900_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc900_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc900_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc900_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc910",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc910_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc910_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc910_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc911",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc911_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc911_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc911_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc920",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc920_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc920_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc920_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc920_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc920_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc920_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc920_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc920_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc920_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc920_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc920_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc920_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc920_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc920_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc920_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc920_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc920_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc920_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc930",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc930_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc930_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc930_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc930_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc930_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc930_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc930_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc930_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc930_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc930_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc930_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc930_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc930_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc930_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc930_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/agnes_tachyon/agtc930_05.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc930_05l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc930_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc940",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc940_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc940_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc940_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc940_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc940_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc940_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc940_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc940_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc940_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc940_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc940_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc940_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "agnes_tachyon",
+      "id": "agtc950",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/agnes_tachyon/agtc950_00.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc950_00l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc950_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/agnes_tachyon/agtc950_01.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc950_01l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc950_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/agnes_tachyon/agtc950_02.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc950_02l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc950_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/agnes_tachyon/agtc950_03.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc950_03l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc950_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/agnes_tachyon/agtc950_04.png.png",
+          "left": "assets/sprites/agnes_tachyon/agtc950_04l.png.png",
+          "right": "assets/sprites/agnes_tachyon/agtc950_04r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr001A",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr001A_00.png.png",
+          "left": "assets/sprites/air_groove/aigr001A_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr001A_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr001A_01.png.png",
+          "left": "assets/sprites/air_groove/aigr001A_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr001A_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr001A_02.png.png",
+          "left": "assets/sprites/air_groove/aigr001A_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr001A_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr100",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr100_00.png.png",
+          "left": "assets/sprites/air_groove/aigr100_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr100_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr100_01.png.png",
+          "left": "assets/sprites/air_groove/aigr100_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr100_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr100_02.png.png",
+          "left": "assets/sprites/air_groove/aigr100_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr100_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr100_03.png.png",
+          "left": "assets/sprites/air_groove/aigr100_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr100_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr101",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr101_00.png.png",
+          "left": "assets/sprites/air_groove/aigr101_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr101_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr101_01.png.png",
+          "left": "assets/sprites/air_groove/aigr101_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr101_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr101_02.png.png",
+          "left": "assets/sprites/air_groove/aigr101_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr101_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr101_03.png.png",
+          "left": "assets/sprites/air_groove/aigr101_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr101_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr101_04.png.png",
+          "left": "assets/sprites/air_groove/aigr101_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr101_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr101_05.png.png",
+          "left": "assets/sprites/air_groove/aigr101_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr101_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr102",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr102_00.png.png",
+          "left": "assets/sprites/air_groove/aigr102_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr102_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr102_01.png.png",
+          "left": "assets/sprites/air_groove/aigr102_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr102_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr102_02.png.png",
+          "left": "assets/sprites/air_groove/aigr102_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr102_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr102_03.png.png",
+          "left": "assets/sprites/air_groove/aigr102_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr102_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr102_04.png.png",
+          "left": "assets/sprites/air_groove/aigr102_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr102_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr102_05.png.png",
+          "left": "assets/sprites/air_groove/aigr102_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr102_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr110",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr110_00.png.png",
+          "left": "assets/sprites/air_groove/aigr110_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr110_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr110_01.png.png",
+          "left": "assets/sprites/air_groove/aigr110_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr110_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr111",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr111_00.png.png",
+          "left": "assets/sprites/air_groove/aigr111_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr111_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr111_01.png.png",
+          "left": "assets/sprites/air_groove/aigr111_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr111_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr111_02.png.png",
+          "left": "assets/sprites/air_groove/aigr111_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr111_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr111_03.png.png",
+          "left": "assets/sprites/air_groove/aigr111_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr111_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr111_04.png.png",
+          "left": "assets/sprites/air_groove/aigr111_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr111_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr111_05.png.png",
+          "left": "assets/sprites/air_groove/aigr111_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr111_05r.png.png"
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/air_groove/aigr111_06.png.png",
+          "left": "assets/sprites/air_groove/aigr111_06l.png.png",
+          "right": "assets/sprites/air_groove/aigr111_06r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr112",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr112_00.png.png",
+          "left": "assets/sprites/air_groove/aigr112_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr112_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr112_01.png.png",
+          "left": "assets/sprites/air_groove/aigr112_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr112_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr113",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr113_00.png.png",
+          "left": "assets/sprites/air_groove/aigr113_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr113_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr113_01.png.png",
+          "left": "assets/sprites/air_groove/aigr113_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr113_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr120",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr120_00.png.png",
+          "left": "assets/sprites/air_groove/aigr120_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr120_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr120_01.png.png",
+          "left": "assets/sprites/air_groove/aigr120_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr120_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr121",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr121_00.png.png",
+          "left": "assets/sprites/air_groove/aigr121_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr121_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr130",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr130_00.png.png",
+          "left": "assets/sprites/air_groove/aigr130_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr130_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr131",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr131_00.png.png",
+          "left": "assets/sprites/air_groove/aigr131_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr131_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr132",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr132_00.png.png",
+          "left": "assets/sprites/air_groove/aigr132_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr132_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr133",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr133_00.png.png",
+          "left": "assets/sprites/air_groove/aigr133_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr133_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr138",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr138_00.png.png",
+          "left": "assets/sprites/air_groove/aigr138_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr138_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr138_01.png.png",
+          "left": "assets/sprites/air_groove/aigr138_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr138_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr138_02.png.png",
+          "left": "assets/sprites/air_groove/aigr138_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr138_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr138_03.png.png",
+          "left": "assets/sprites/air_groove/aigr138_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr138_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr139",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr139_00.png.png",
+          "left": "assets/sprites/air_groove/aigr139_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr139_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr139_01.png.png",
+          "left": "assets/sprites/air_groove/aigr139_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr139_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr139_02.png.png",
+          "left": "assets/sprites/air_groove/aigr139_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr139_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr150",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr150_00.png.png",
+          "left": "assets/sprites/air_groove/aigr150_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr150_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr151",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr151_00.png.png",
+          "left": "assets/sprites/air_groove/aigr151_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr151_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr152",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr152_00.png.png",
+          "left": "assets/sprites/air_groove/aigr152_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr152_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr153",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr153_00.png.png",
+          "left": "assets/sprites/air_groove/aigr153_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr153_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr160",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr160_00.png.png",
+          "left": "assets/sprites/air_groove/aigr160_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr160_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr160_01.png.png",
+          "left": "assets/sprites/air_groove/aigr160_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr160_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr160_02.png.png",
+          "left": "assets/sprites/air_groove/aigr160_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr160_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr160_03.png.png",
+          "left": "assets/sprites/air_groove/aigr160_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr160_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr161",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr161_00.png.png",
+          "left": "assets/sprites/air_groove/aigr161_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr161_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr161_01.png.png",
+          "left": "assets/sprites/air_groove/aigr161_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr161_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr161_02.png.png",
+          "left": "assets/sprites/air_groove/aigr161_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr161_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr161_03.png.png",
+          "left": "assets/sprites/air_groove/aigr161_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr161_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr162",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr162_00.png.png",
+          "left": "assets/sprites/air_groove/aigr162_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr162_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr162_01.png.png",
+          "left": "assets/sprites/air_groove/aigr162_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr162_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr162_02.png.png",
+          "left": "assets/sprites/air_groove/aigr162_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr162_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr162_03.png.png",
+          "left": "assets/sprites/air_groove/aigr162_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr162_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr162_04.png.png",
+          "left": "assets/sprites/air_groove/aigr162_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr162_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr162_05.png.png",
+          "left": "assets/sprites/air_groove/aigr162_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr162_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr163",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr163_00.png.png",
+          "left": "assets/sprites/air_groove/aigr163_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr163_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr163_01.png.png",
+          "left": "assets/sprites/air_groove/aigr163_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr163_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr163_02.png.png",
+          "left": "assets/sprites/air_groove/aigr163_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr163_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr163_03.png.png",
+          "left": "assets/sprites/air_groove/aigr163_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr163_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr164",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr164_00.png.png",
+          "left": "assets/sprites/air_groove/aigr164_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr164_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr164_01.png.png",
+          "left": "assets/sprites/air_groove/aigr164_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr164_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr200",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr200_00.png.png",
+          "left": "assets/sprites/air_groove/aigr200_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr200_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr200_01.png.png",
+          "left": "assets/sprites/air_groove/aigr200_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr200_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr200_02.png.png",
+          "left": "assets/sprites/air_groove/aigr200_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr200_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr200_03.png.png",
+          "left": "assets/sprites/air_groove/aigr200_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr200_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr200_04.png.png",
+          "left": "assets/sprites/air_groove/aigr200_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr200_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr200_05.png.png",
+          "left": "assets/sprites/air_groove/aigr200_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr200_05r.png.png"
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/air_groove/aigr200_06.png.png",
+          "left": "assets/sprites/air_groove/aigr200_06l.png.png",
+          "right": "assets/sprites/air_groove/aigr200_06r.png.png"
+        },
+        {
+          "frame": "07",
+          "center": "assets/sprites/air_groove/aigr200_07.png.png",
+          "left": "assets/sprites/air_groove/aigr200_07l.png.png",
+          "right": "assets/sprites/air_groove/aigr200_07r.png.png"
+        },
+        {
+          "frame": "08",
+          "center": "assets/sprites/air_groove/aigr200_08.png.png",
+          "left": "assets/sprites/air_groove/aigr200_08l.png.png",
+          "right": "assets/sprites/air_groove/aigr200_08r.png.png"
+        },
+        {
+          "frame": "09",
+          "center": "assets/sprites/air_groove/aigr200_09.png.png",
+          "left": "assets/sprites/air_groove/aigr200_09l.png.png",
+          "right": "assets/sprites/air_groove/aigr200_09r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr202",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr202_00.png.png",
+          "left": "assets/sprites/air_groove/aigr202_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr202_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr202_01.png.png",
+          "left": "assets/sprites/air_groove/aigr202_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr202_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr202_02.png.png",
+          "left": "assets/sprites/air_groove/aigr202_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr202_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr203",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr203_00.png.png",
+          "left": "assets/sprites/air_groove/aigr203_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr203_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr203_01.png.png",
+          "left": "assets/sprites/air_groove/aigr203_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr203_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr203_02.png.png",
+          "left": "assets/sprites/air_groove/aigr203_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr203_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr203_03.png.png",
+          "left": "assets/sprites/air_groove/aigr203_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr203_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr210",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr210_00.png.png",
+          "left": "assets/sprites/air_groove/aigr210_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr210_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr210_01.png.png",
+          "left": "assets/sprites/air_groove/aigr210_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr210_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr210_02.png.png",
+          "left": "assets/sprites/air_groove/aigr210_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr210_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr210_03.png.png",
+          "left": "assets/sprites/air_groove/aigr210_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr210_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr300",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr300_00.png.png",
+          "left": "assets/sprites/air_groove/aigr300_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr300_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr300_01.png.png",
+          "left": "assets/sprites/air_groove/aigr300_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr300_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr300_02.png.png",
+          "left": "assets/sprites/air_groove/aigr300_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr300_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr300_03.png.png",
+          "left": "assets/sprites/air_groove/aigr300_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr300_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr300_04.png.png",
+          "left": "assets/sprites/air_groove/aigr300_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr300_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr300_05.png.png",
+          "left": "assets/sprites/air_groove/aigr300_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr300_05r.png.png"
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/air_groove/aigr300_06.png.png",
+          "left": "assets/sprites/air_groove/aigr300_06l.png.png",
+          "right": "assets/sprites/air_groove/aigr300_06r.png.png"
+        },
+        {
+          "frame": "07",
+          "center": "assets/sprites/air_groove/aigr300_07.png.png",
+          "left": "assets/sprites/air_groove/aigr300_07l.png.png",
+          "right": "assets/sprites/air_groove/aigr300_07r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr310",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr310_00.png.png",
+          "left": "assets/sprites/air_groove/aigr310_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr310_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr310_01.png.png",
+          "left": "assets/sprites/air_groove/aigr310_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr310_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr320",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr320_00.png.png",
+          "left": "assets/sprites/air_groove/aigr320_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr320_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr320_01.png.png",
+          "left": "assets/sprites/air_groove/aigr320_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr320_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr320_02.png.png",
+          "left": "assets/sprites/air_groove/aigr320_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr320_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr320_03.png.png",
+          "left": "assets/sprites/air_groove/aigr320_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr320_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr320_04.png.png",
+          "left": "assets/sprites/air_groove/aigr320_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr320_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr320_05.png.png",
+          "left": "assets/sprites/air_groove/aigr320_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr320_05r.png.png"
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/air_groove/aigr320_06.png.png",
+          "left": "assets/sprites/air_groove/aigr320_06l.png.png",
+          "right": "assets/sprites/air_groove/aigr320_06r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr330",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr330_00.png.png",
+          "left": "assets/sprites/air_groove/aigr330_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr330_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr330_01.png.png",
+          "left": "assets/sprites/air_groove/aigr330_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr330_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr330_02.png.png",
+          "left": "assets/sprites/air_groove/aigr330_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr330_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr340",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr340_00.png.png",
+          "left": "assets/sprites/air_groove/aigr340_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr340_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr341",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr341_00.png.png",
+          "left": "assets/sprites/air_groove/aigr341_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr341_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr350",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr350_00.png.png",
+          "left": "assets/sprites/air_groove/aigr350_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr350_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr350_01.png.png",
+          "left": "assets/sprites/air_groove/aigr350_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr350_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr350_02.png.png",
+          "left": "assets/sprites/air_groove/aigr350_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr350_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr350_03.png.png",
+          "left": "assets/sprites/air_groove/aigr350_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr350_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr360",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr360_00.png.png",
+          "left": "assets/sprites/air_groove/aigr360_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr360_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr360_01.png.png",
+          "left": "assets/sprites/air_groove/aigr360_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr360_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr360_02.png.png",
+          "left": "assets/sprites/air_groove/aigr360_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr360_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr360_03.png.png",
+          "left": "assets/sprites/air_groove/aigr360_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr360_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr360_04.png.png",
+          "left": "assets/sprites/air_groove/aigr360_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr360_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr360_05.png.png",
+          "left": "assets/sprites/air_groove/aigr360_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr360_05r.png.png"
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/air_groove/aigr360_06.png.png",
+          "left": "assets/sprites/air_groove/aigr360_06l.png.png",
+          "right": "assets/sprites/air_groove/aigr360_06r.png.png"
+        },
+        {
+          "frame": "07",
+          "center": "assets/sprites/air_groove/aigr360_07.png.png",
+          "left": "assets/sprites/air_groove/aigr360_07l.png.png",
+          "right": "assets/sprites/air_groove/aigr360_07r.png.png"
+        },
+        {
+          "frame": "08",
+          "center": "assets/sprites/air_groove/aigr360_08.png.png",
+          "left": "assets/sprites/air_groove/aigr360_08l.png.png",
+          "right": "assets/sprites/air_groove/aigr360_08r.png.png"
+        },
+        {
+          "frame": "09",
+          "center": "assets/sprites/air_groove/aigr360_09.png.png",
+          "left": "assets/sprites/air_groove/aigr360_09l.png.png",
+          "right": "assets/sprites/air_groove/aigr360_09r.png.png"
+        },
+        {
+          "frame": "10",
+          "center": "assets/sprites/air_groove/aigr360_10.png.png",
+          "left": "assets/sprites/air_groove/aigr360_10l.png.png",
+          "right": "assets/sprites/air_groove/aigr360_10r.png.png"
+        },
+        {
+          "frame": "11",
+          "center": "assets/sprites/air_groove/aigr360_11.png.png",
+          "left": "assets/sprites/air_groove/aigr360_11l.png.png",
+          "right": "assets/sprites/air_groove/aigr360_11r.png.png"
+        },
+        {
+          "frame": "12",
+          "center": "assets/sprites/air_groove/aigr360_12.png.png",
+          "left": "assets/sprites/air_groove/aigr360_12l.png.png",
+          "right": "assets/sprites/air_groove/aigr360_12r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr361",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr361_00.png.png",
+          "left": "assets/sprites/air_groove/aigr361_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr361_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr361_01.png.png",
+          "left": "assets/sprites/air_groove/aigr361_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr361_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr362",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr362_00.png.png",
+          "left": "assets/sprites/air_groove/aigr362_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr362_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr362_01.png.png",
+          "left": "assets/sprites/air_groove/aigr362_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr362_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr363",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr363_00.png.png",
+          "left": "assets/sprites/air_groove/aigr363_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr363_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr363_01.png.png",
+          "left": "assets/sprites/air_groove/aigr363_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr363_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr500",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr500_00.png.png",
+          "left": "assets/sprites/air_groove/aigr500_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr500_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr500_01.png.png",
+          "left": "assets/sprites/air_groove/aigr500_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr500_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr500_02.png.png",
+          "left": "assets/sprites/air_groove/aigr500_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr500_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr500_03.png.png",
+          "left": "assets/sprites/air_groove/aigr500_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr500_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr510",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr510_00.png.png",
+          "left": "assets/sprites/air_groove/aigr510_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr510_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr510_01.png.png",
+          "left": "assets/sprites/air_groove/aigr510_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr510_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr510_02.png.png",
+          "left": "assets/sprites/air_groove/aigr510_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr510_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr510_03.png.png",
+          "left": "assets/sprites/air_groove/aigr510_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr510_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr510_04.png.png",
+          "left": "assets/sprites/air_groove/aigr510_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr510_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr510_05.png.png",
+          "left": "assets/sprites/air_groove/aigr510_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr510_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr520",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr520_00.png.png",
+          "left": "assets/sprites/air_groove/aigr520_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr520_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr520_01.png.png",
+          "left": "assets/sprites/air_groove/aigr520_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr520_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr520_02.png.png",
+          "left": "assets/sprites/air_groove/aigr520_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr520_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr530",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr530_00.png.png",
+          "left": "assets/sprites/air_groove/aigr530_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr530_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr530_01.png.png",
+          "left": "assets/sprites/air_groove/aigr530_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr530_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr540",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr540_00.png.png",
+          "left": "assets/sprites/air_groove/aigr540_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr540_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr540_01.png.png",
+          "left": "assets/sprites/air_groove/aigr540_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr540_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr550",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr550_00.png.png",
+          "left": "assets/sprites/air_groove/aigr550_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr550_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr550_01.png.png",
+          "left": "assets/sprites/air_groove/aigr550_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr550_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr550_02.png.png",
+          "left": "assets/sprites/air_groove/aigr550_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr550_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr550_03.png.png",
+          "left": "assets/sprites/air_groove/aigr550_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr550_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr600",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr600_00.png.png",
+          "left": "assets/sprites/air_groove/aigr600_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr600_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr600_01.png.png",
+          "left": "assets/sprites/air_groove/aigr600_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr600_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr600_02.png.png",
+          "left": "assets/sprites/air_groove/aigr600_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr600_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr600_03.png.png",
+          "left": "assets/sprites/air_groove/aigr600_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr600_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr600_04.png.png",
+          "left": "assets/sprites/air_groove/aigr600_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr600_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr600_05.png.png",
+          "left": "assets/sprites/air_groove/aigr600_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr600_05r.png.png"
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/air_groove/aigr600_06.png.png",
+          "left": "assets/sprites/air_groove/aigr600_06l.png.png",
+          "right": "assets/sprites/air_groove/aigr600_06r.png.png"
+        },
+        {
+          "frame": "07",
+          "center": "assets/sprites/air_groove/aigr600_07.png.png",
+          "left": "assets/sprites/air_groove/aigr600_07l.png.png",
+          "right": "assets/sprites/air_groove/aigr600_07r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr601",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr601_00.png.png",
+          "left": "assets/sprites/air_groove/aigr601_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr601_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr601_01.png.png",
+          "left": "assets/sprites/air_groove/aigr601_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr601_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr601_02.png.png",
+          "left": "assets/sprites/air_groove/aigr601_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr601_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr601_03.png.png",
+          "left": "assets/sprites/air_groove/aigr601_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr601_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr601_04.png.png",
+          "left": "assets/sprites/air_groove/aigr601_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr601_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr601_05.png.png",
+          "left": "assets/sprites/air_groove/aigr601_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr601_05r.png.png"
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/air_groove/aigr601_06.png.png",
+          "left": "assets/sprites/air_groove/aigr601_06l.png.png",
+          "right": "assets/sprites/air_groove/aigr601_06r.png.png"
+        },
+        {
+          "frame": "07",
+          "center": "assets/sprites/air_groove/aigr601_07.png.png",
+          "left": "assets/sprites/air_groove/aigr601_07l.png.png",
+          "right": "assets/sprites/air_groove/aigr601_07r.png.png"
+        },
+        {
+          "frame": "08",
+          "center": "assets/sprites/air_groove/aigr601_08.png.png",
+          "left": "assets/sprites/air_groove/aigr601_08l.png.png",
+          "right": "assets/sprites/air_groove/aigr601_08r.png.png"
+        },
+        {
+          "frame": "09",
+          "center": "assets/sprites/air_groove/aigr601_09.png.png",
+          "left": "assets/sprites/air_groove/aigr601_09l.png.png",
+          "right": "assets/sprites/air_groove/aigr601_09r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr602",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr602_00.png.png",
+          "left": "assets/sprites/air_groove/aigr602_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr602_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr602_01.png.png",
+          "left": "assets/sprites/air_groove/aigr602_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr602_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr602_02.png.png",
+          "left": "assets/sprites/air_groove/aigr602_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr602_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr700",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr700_00.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr700_01.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr700_02.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr700_03.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr700_04.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr700_05.png.png",
+          "left": null,
+          "right": null
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr701",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr701_00.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr701_01.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr701_02.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr701_03.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr701_04.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr701_05.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "06",
+          "center": "assets/sprites/air_groove/aigr701_06.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "07",
+          "center": "assets/sprites/air_groove/aigr701_07.png.png",
+          "left": null,
+          "right": null
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr703",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr703_00.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr703_01.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr703_02.png.png",
+          "left": null,
+          "right": null
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr704",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr704_00.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr704_01.png.png",
+          "left": null,
+          "right": null
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr704_02.png.png",
+          "left": null,
+          "right": null
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr706",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr706_00.png.png",
+          "left": "assets/sprites/air_groove/aigr706_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr706_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr706_01.png.png",
+          "left": "assets/sprites/air_groove/aigr706_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr706_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr706_02.png.png",
+          "left": "assets/sprites/air_groove/aigr706_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr706_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr706_03.png.png",
+          "left": "assets/sprites/air_groove/aigr706_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr706_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr706_04.png.png",
+          "left": "assets/sprites/air_groove/aigr706_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr706_04r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr707",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr707_00.png.png",
+          "left": "assets/sprites/air_groove/aigr707_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr707_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr707_01.png.png",
+          "left": "assets/sprites/air_groove/aigr707_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr707_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr707_02.png.png",
+          "left": "assets/sprites/air_groove/aigr707_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr707_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr730",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr730_00.png.png",
+          "left": "assets/sprites/air_groove/aigr730_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr730_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr730_01.png.png",
+          "left": "assets/sprites/air_groove/aigr730_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr730_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr730_02.png.png",
+          "left": "assets/sprites/air_groove/aigr730_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr730_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr730_03.png.png",
+          "left": "assets/sprites/air_groove/aigr730_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr730_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr800",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr800_00.png.png",
+          "left": "assets/sprites/air_groove/aigr800_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr800_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr800_01.png.png",
+          "left": "assets/sprites/air_groove/aigr800_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr800_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr800_02.png.png",
+          "left": "assets/sprites/air_groove/aigr800_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr800_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr800_03.png.png",
+          "left": "assets/sprites/air_groove/aigr800_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr800_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr801",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr801_00.png.png",
+          "left": "assets/sprites/air_groove/aigr801_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr801_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr801_01.png.png",
+          "left": "assets/sprites/air_groove/aigr801_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr801_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr801_02.png.png",
+          "left": "assets/sprites/air_groove/aigr801_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr801_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr801_03.png.png",
+          "left": "assets/sprites/air_groove/aigr801_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr801_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr801_04.png.png",
+          "left": "assets/sprites/air_groove/aigr801_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr801_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr801_05.png.png",
+          "left": "assets/sprites/air_groove/aigr801_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr801_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr802",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr802_00.png.png",
+          "left": "assets/sprites/air_groove/aigr802_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr802_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr802_01.png.png",
+          "left": "assets/sprites/air_groove/aigr802_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr802_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr802_02.png.png",
+          "left": "assets/sprites/air_groove/aigr802_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr802_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr802_03.png.png",
+          "left": "assets/sprites/air_groove/aigr802_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr802_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr810",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr810_00.png.png",
+          "left": "assets/sprites/air_groove/aigr810_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr810_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr811",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr811_00.png.png",
+          "left": "assets/sprites/air_groove/aigr811_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr811_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr812",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr812_00.png.png",
+          "left": "assets/sprites/air_groove/aigr812_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr812_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr813",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr813_00.png.png",
+          "left": "assets/sprites/air_groove/aigr813_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr813_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr820",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr820_00.png.png",
+          "left": "assets/sprites/air_groove/aigr820_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr820_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr820_01.png.png",
+          "left": "assets/sprites/air_groove/aigr820_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr820_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr821",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr821_00.png.png",
+          "left": "assets/sprites/air_groove/aigr821_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr821_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr821_01.png.png",
+          "left": "assets/sprites/air_groove/aigr821_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr821_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr822",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr822_00.png.png",
+          "left": "assets/sprites/air_groove/aigr822_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr822_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr822_01.png.png",
+          "left": "assets/sprites/air_groove/aigr822_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr822_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr823",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr823_00.png.png",
+          "left": "assets/sprites/air_groove/aigr823_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr823_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr823_01.png.png",
+          "left": "assets/sprites/air_groove/aigr823_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr823_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr824",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr824_00.png.png",
+          "left": "assets/sprites/air_groove/aigr824_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr824_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr830",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr830_00.png.png",
+          "left": "assets/sprites/air_groove/aigr830_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr830_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr830_01.png.png",
+          "left": "assets/sprites/air_groove/aigr830_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr830_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr830_02.png.png",
+          "left": "assets/sprites/air_groove/aigr830_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr830_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr840",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr840_00.png.png",
+          "left": "assets/sprites/air_groove/aigr840_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr840_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr840_01.png.png",
+          "left": "assets/sprites/air_groove/aigr840_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr840_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr840_02.png.png",
+          "left": "assets/sprites/air_groove/aigr840_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr840_02r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr850",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr850_00.png.png",
+          "left": "assets/sprites/air_groove/aigr850_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr850_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr850_01.png.png",
+          "left": "assets/sprites/air_groove/aigr850_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr850_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr850_02.png.png",
+          "left": "assets/sprites/air_groove/aigr850_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr850_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr850_03.png.png",
+          "left": "assets/sprites/air_groove/aigr850_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr850_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr860",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr860_00.png.png",
+          "left": "assets/sprites/air_groove/aigr860_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr860_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr860_01.png.png",
+          "left": "assets/sprites/air_groove/aigr860_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr860_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr860_02.png.png",
+          "left": "assets/sprites/air_groove/aigr860_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr860_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr860_03.png.png",
+          "left": "assets/sprites/air_groove/aigr860_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr860_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr870",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr870_00.png.png",
+          "left": "assets/sprites/air_groove/aigr870_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr870_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr870_01.png.png",
+          "left": "assets/sprites/air_groove/aigr870_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr870_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr880",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr880_00.png.png",
+          "left": "assets/sprites/air_groove/aigr880_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr880_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr880_01.png.png",
+          "left": "assets/sprites/air_groove/aigr880_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr880_01r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr900",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr900_00.png.png",
+          "left": "assets/sprites/air_groove/aigr900_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr900_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr900_01.png.png",
+          "left": "assets/sprites/air_groove/aigr900_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr900_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr900_02.png.png",
+          "left": "assets/sprites/air_groove/aigr900_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr900_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr900_03.png.png",
+          "left": "assets/sprites/air_groove/aigr900_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr900_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr900_04.png.png",
+          "left": "assets/sprites/air_groove/aigr900_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr900_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr900_05.png.png",
+          "left": "assets/sprites/air_groove/aigr900_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr900_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr910",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr910_00.png.png",
+          "left": "assets/sprites/air_groove/aigr910_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr910_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr911",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr911_00.png.png",
+          "left": "assets/sprites/air_groove/aigr911_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr911_00r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr920",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr920_00.png.png",
+          "left": "assets/sprites/air_groove/aigr920_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr920_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr920_01.png.png",
+          "left": "assets/sprites/air_groove/aigr920_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr920_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr920_02.png.png",
+          "left": "assets/sprites/air_groove/aigr920_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr920_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr920_03.png.png",
+          "left": "assets/sprites/air_groove/aigr920_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr920_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr920_04.png.png",
+          "left": "assets/sprites/air_groove/aigr920_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr920_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr920_05.png.png",
+          "left": "assets/sprites/air_groove/aigr920_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr920_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr930",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr930_00.png.png",
+          "left": "assets/sprites/air_groove/aigr930_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr930_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr930_01.png.png",
+          "left": "assets/sprites/air_groove/aigr930_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr930_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr930_02.png.png",
+          "left": "assets/sprites/air_groove/aigr930_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr930_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr930_03.png.png",
+          "left": "assets/sprites/air_groove/aigr930_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr930_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr930_04.png.png",
+          "left": "assets/sprites/air_groove/aigr930_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr930_04r.png.png"
+        },
+        {
+          "frame": "05",
+          "center": "assets/sprites/air_groove/aigr930_05.png.png",
+          "left": "assets/sprites/air_groove/aigr930_05l.png.png",
+          "right": "assets/sprites/air_groove/aigr930_05r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr940",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr940_00.png.png",
+          "left": "assets/sprites/air_groove/aigr940_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr940_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr940_01.png.png",
+          "left": "assets/sprites/air_groove/aigr940_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr940_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr940_02.png.png",
+          "left": "assets/sprites/air_groove/aigr940_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr940_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr940_03.png.png",
+          "left": "assets/sprites/air_groove/aigr940_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr940_03r.png.png"
+        }
+      ]
+    },
+    {
+      "character": "air_groove",
+      "id": "aigr950",
+      "frames": [
+        {
+          "frame": "00",
+          "center": "assets/sprites/air_groove/aigr950_00.png.png",
+          "left": "assets/sprites/air_groove/aigr950_00l.png.png",
+          "right": "assets/sprites/air_groove/aigr950_00r.png.png"
+        },
+        {
+          "frame": "01",
+          "center": "assets/sprites/air_groove/aigr950_01.png.png",
+          "left": "assets/sprites/air_groove/aigr950_01l.png.png",
+          "right": "assets/sprites/air_groove/aigr950_01r.png.png"
+        },
+        {
+          "frame": "02",
+          "center": "assets/sprites/air_groove/aigr950_02.png.png",
+          "left": "assets/sprites/air_groove/aigr950_02l.png.png",
+          "right": "assets/sprites/air_groove/aigr950_02r.png.png"
+        },
+        {
+          "frame": "03",
+          "center": "assets/sprites/air_groove/aigr950_03.png.png",
+          "left": "assets/sprites/air_groove/aigr950_03l.png.png",
+          "right": "assets/sprites/air_groove/aigr950_03r.png.png"
+        },
+        {
+          "frame": "04",
+          "center": "assets/sprites/air_groove/aigr950_04.png.png",
+          "left": "assets/sprites/air_groove/aigr950_04l.png.png",
+          "right": "assets/sprites/air_groove/aigr950_04r.png.png"
+        }
+      ]
+    }
+  ]
+}
