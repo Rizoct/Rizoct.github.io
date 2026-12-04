@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sprite Test — Horse Race</title>
+  <style>
+    :root {
+      --bg: #0f1220;
+      --panel: rgba(26, 31, 51, 0.88);
+      --accent: #7c9cff;
+      --text: #e6e9f2;
+      --muted: #8a90a8;
+      --danger: #ff6b6b;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(1200px 600px at 50% -10%, #2a3050, var(--bg));
+      color: var(--text);
+    }
+    canvas { display: block; }
+
+    .hud {
+      position: fixed; top: 12px; left: 12px; right: 12px;
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+      background: var(--panel); backdrop-filter: blur(6px);
+      padding: 10px 14px; border-radius: 12px; border: 1px solid #3a4060;
+      font-size: 14px; z-index: 5;
+    }
+    .hud label { display: flex; flex-direction: column; gap: 2px; color: var(--muted); font-size: 12px; }
+    .hud select {
+      padding: 6px 8px; border-radius: 8px; border: 1px solid #3a4060;
+      background: #12162a; color: var(--text); font-size: 14px; min-width: 180px;
+    }
+    .stat { font-weight: 700; font-size: 18px; }
+    .status { color: var(--danger); font-weight: 600; min-width: 120px; }
+    .hint { margin-left: auto; color: var(--muted); font-size: 12px; }
+
+    .overlay {
+      position: fixed; inset: 0; display: grid; place-items: center;
+      background: rgba(0,0,0,0.55); z-index: 10;
+    }
+    .overlay.hidden { display: none; }
+    .card {
+      background: var(--panel); border: 1px solid #3a4060; border-radius: 16px;
+      padding: 28px 36px; text-align: center; min-width: 260px;
+    }
+    .card h2 { margin: 0 0 8px; }
+    .card p { color: var(--muted); margin: 0 0 16px; }
+    .card button {
+      padding: 10px 22px; border-radius: 10px; border: none; cursor: pointer;
+      background: var(--accent); color: #0b0e1a; font-weight: 700; font-size: 15px;
+    }
+    .card button:hover { filter: brightness(1.1); }
+
+    .loading {
+      position: fixed; inset: 0; display: grid; place-items: center;
+      background: rgba(0,0,0,0.6); color: var(--text); font-size: 18px; z-index: 20;
+    }
+    .loading.hidden { display: none; }
+  </style>
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div class="hud">
+    <label>Character
+      <select id="charSelect"></select>
+    </label>
+    <div class="stat">Score: <span id="score">0</span></div>
+    <span id="status" class="status"></span>
+    <div class="hint">Space / ↑ jump · Shift sprint · R restart race</div>
+  </div>
+  <div id="overlay" class="overlay hidden">
+    <div class="card">
+      <h2>Game Over</h2>
+      <p>Score: <span id="finalScore">0</span></p>
+      <button id="restartBtn">Restart</button>
+    </div>
+  </div>
+  <div id="loading" class="loading">Loading sprites…</div>
+  <script src="sprite_test.js"></script>
+</body>
+</html>

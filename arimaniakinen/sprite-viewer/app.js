@@ -21,6 +21,7 @@
   const pauseBtn = document.getElementById('pauseBtn');
   const prevBtn = document.getElementById('prevBtn');
   const nextBtn = document.getElementById('nextBtn');
+  const downloadBtn = document.getElementById('downloadBtn');
   const loopChk = document.getElementById('loop');
 
   let manifest;
@@ -206,6 +207,80 @@
     if (playing) { stop(); play(); }
   }
 
+  function loadImage(src) {
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      img.onload = () => resolve(img);
+      img.onerror = reject;
+      img.src = src;
+    });
+  }
+
+  async function renderFrameCanvas(entry) {
+    const canvas = document.createElement('canvas');
+    canvas.width = 64;
+    canvas.height = 64;
+    const ctx = canvas.getContext('2d');
+    ctx.imageSmoothingEnabled = false;
+    // color key for transparency
+    ctx.fillStyle = '#ff00ff';
+    ctx.fillRect(0, 0, 64, 64);
+    const flip = currentDir === 'right';
+    async function draw(src) {
+      if (!src) return;
+      const img = await loadImage(src);
+      ctx.save();
+      if (flip) { ctx.translate(64, 0); ctx.scale(-1, 1); }
+      ctx.drawImage(img, 0, 0, 64, 64);
+      ctx.restore();
+    }
+    await draw(entry.base);
+    await draw(entry.overlay);
+    return canvas;
+  }
+
+  async function downloadGif() {
+    if (!frames.length) return;
+    downloadBtn.disabled = true;
+    const originalText = downloadBtn.textContent;
+    downloadBtn.textContent = 'Rendering...';
+    try {
+      const fps = parseInt(fpsInput.value, 10) || 12;
+      const delay = Math.max(20, Math.round(1000 / fps));
+      const gif = new GIF({
+        workers: 2,
+        quality: 10,
+        workerScript: 'lib/gif.worker.js',
+        width: 64,
+        height: 64,
+        transparent: 0xff00ff,
+        background: '#ff00ff',
+        repeat: 0
+      });
+      for (const entry of frames) {
+        const canvas = await renderFrameCanvas(entry);
+        gif.addFrame(canvas, { delay, copy: true });
+      }
+      gif.on('finished', function (blob) {
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = currentChar + '_' + animSelect.value + '_' + currentDir + '.gif';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        downloadBtn.disabled = false;
+        downloadBtn.textContent = originalText;
+      });
+      gif.render();
+    } catch (e) {
+      console.error(e);
+      downloadBtn.disabled = false;
+      downloadBtn.textContent = originalText;
+    }
+  }
+
   populateCharSelect();
   const defaultChar = manifest.characters.includes('agnes_tachyon') ? 'agnes_tachyon' : manifest.characters[0];
   charSelect.value = defaultChar;
@@ -235,6 +310,7 @@
   prevBtn.addEventListener('click', () => { if (!frames.length) return; index = (index - 1 + frames.length) % frames.length; showFrame(); });
   nextBtn.addEventListener('click', () => { if (!frames.length) return; index = (index + 1) % frames.length; showFrame(); });
   loopChk.addEventListener('change', () => {});
+  downloadBtn.addEventListener('click', downloadGif);
 
   // preload first few
 })();
