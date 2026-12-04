@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARIMANIA-KINEN — Uma Musume Community Race (G1 · Turf 2500m Long)</title>
+  <meta name="description" content="Arimania-Kinen: the community-run G1 race for Umamusume fans. Turf, 2500m, long distance — pick your runner and chase the wire.">
+  <meta property="og:title" content="ARIMANIA-KINEN — Uma Musume Community Race">
+  <meta property="og:description" content="G1 · Turf 2500m Long. The community cup where every umasume dashes for glory.">
+  <meta property="og:image" content="assets/images/arima_logo.png">
+  <meta name="theme-color" content="#0f2138">
+  <link rel="icon" href="assets/images/arima_logo.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body>
+
+  <!-- ============ scroll progress ============ -->
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- ============ nav ============ -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top">
+      <img src="assets/images/arima_logo.png" alt="" width="42" height="42">
+      <span class="nav__brand-text">ARIMANIA<em>-</em>KINEN</span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#join" class="btn btn--small btn--gold">Join</a>
+    </nav>
+    <button class="nav__burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ hero ============ -->
+    <section class="hero" id="hero">
+      <!-- depth layers (parallax speeds set via data-speed) -->
+      <div class="hero__sky" aria-hidden="true"></div>
+      <div class="hero__sun" aria-hidden="true"></div>
+      <div class="hero__layer hero__clouds" data-speed="0.06" aria-hidden="true">
+        <span class="cloud cloud--1"></span>
+        <span class="cloud cloud--2"></span>
+        <span class="cloud cloud--3"></span>
+      </div>
+      <div class="hero__layer hero__skyline-wrap" data-speed="0.14" aria-hidden="true">
+        <svg class="hero__skyline" viewBox="0 0 1440 170" preserveAspectRatio="none">
+          <path fill="#1f5f94" opacity=".45" d="M0,170 V120 H50 V96 H96 V120 H150 V70 H178 V52 H236 V70 H264 V120 H330 V104 H366 V84 H428 V104 H472 V120 H524 V60 H566 V40 H598 V60 H650 V120 H712 V92 H772 V120 H830 V74 H872 V54 H916 V74 H966 V120 H1024 V106 H1076 V120 H1132 V64 H1176 V44 H1218 V64 H1268 V120 H1326 V98 H1378 V120 H1440 V170 Z"/>
+          <path fill="#16496f" opacity=".55" d="M0,170 V138 H120 V126 H210 V138 H340 V118 H460 V138 H600 V128 H740 V138 H880 V116 H1010 V138 H1150 V126 H1290 V138 H1440 V170 Z"/>
+        </svg>
+      </div>
+      <div class="hero__layer hero__ground" data-speed="0.22" aria-hidden="true">
+        <div class="hero__ground-plane">
+          <div class="hero__ground-stripes"></div>
+        </div>
+        <div class="hero__rail"></div>
+      </div>
+      <div class="hero__confetti" id="confetti" aria-hidden="true"></div>
+
+      <!-- content -->
+      <div class="hero__content">
+        <p class="hero__badge"><span class="g1">🐎</span> UMA MUSUME <i>COMMUNITY</i></p>
+        <div class="hero__logo-wrap tilt" id="heroLogoWrap">
+          <img class="hero__logo" src="assets/images/arima_logo.png"
+               alt="Arimania-Kinen — G1 Turf 2500m Long community race logo"
+               width="360" height="360" fetchpriority="high">
+        </div>
+        <h1 class="hero__title">ARIMANIA-<span>KINEN</span></h1>
+        <p class="hero__sub">Arimania Kinen is a fan-based community for Uma Musume —<br>where every umamusume's thunder meets a fand's <strong>heart</strong>.</p>
+        <div class="hero__cta">
+          <a class="btn btn--gold" href="#join">Join the Komunitas</a>
+          <a class="btn btn--ghost" href="#about">The story</a>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#about" aria-label="Scroll to next section">
+        <span class="hero__scroll-mouse"><i></i></span>SCROLL
+      </a>
+    </section>
+
+    <!-- ============ about ============ -->
+    <section class="section section--light" id="about">
+      <div class="container">
+        <header class="sec-head depth">
+          <p class="sec-head__kicker" data-3d>Apa itu Arimania Kinen?</p>
+          <h2 class="sec-head__title" data-3d">Sebuah komunitas Uma Musume, bukan cuma <em>Komunitas</em> biasa,<br>tapi tempat <em>Tongkrongan Trainer</em>.</h2>
+        </header>
+
+        <div class="about__grid">
+          <div class="depth">
+          <div class="about__copy" data-3d>
+            <p>
+              <strong>Arimania Kinen</strong> is a fan-based community for
+              <em>Uma Musume: Pretty Derby</em> — born from the love of every
+              player, trainer and dreamer who chased a turf run of their own.
+              Arimania Kinen is where the fandom gathers to cheer, create and
+              run together. 🏇
+            </p>
+            <p>
+              From the grandstand of the <strong>G1</strong> to the everyday
+              love of the game — this is the home of Uma Musume fans. From
+              <strong>Malang, Indonesia 🇮🇩</strong> to every other corner of
+              the fandom, your <strong>horse</strong> waits at the gate.
+            </p>
+            <a class="btn btn--pink" href="#join">Join the Komunitas</a>
+          </div>
+          </div>
+
+          <ul class="about__facts depth">
+            <li class="fact tilt" data-3d>
+              <span class="fact__num">01</span>
+              <h3>Utsuru Race Cup</h3>
+              <p>Bring your best horse and compete for the ultimate prize. Using Champion Meeting's Format, bring your three best horses.</p>
+            </li>
+            <li class="fact tilt" data-3d>
+              <span class="fact__num">02</span>
+              <h3>Open to all</h3>
+              <p>Newcomers and veterans line up in the same starting gate.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="curb" aria-hidden="true"></div>
+
+    <!-- ============ join ============ -->
+    <section class="section section--join" id="join">
+      <div class="container">
+        <div class="join depth">
+          <p class="sec-head__kicker" data-3d>Get in the squad</p>
+          <h2 class="join__title" data-3d>Join the <em>Komunitas</em>?</h2>
+          <p class="join__sub" data-3d>
+            🐎 <strong>Komunitas Tongkrongan Torena Uma Musume</strong> 🐎<br>
+            Malang - ID 🇮🇩 <span class="join__open">Terbuka untuk semua domisili</span><br>
+            🏆 Best Community Awards <strong>Utsuru 10.5</strong>
+          </p>
+          <!-- Replace href="#" with your community links -->
+          <div class="join__links" data-3d>
+            <a class="btn btn--gold btn--big" href="#" rel="noopener">Discord</a>
+            <a class="btn btn--ghost btn--big" href="#" rel="noopener">X / Twitter</a>
+            <a class="btn btn--ghost btn--big" href="#" rel="noopener">YouTube</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ footer ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/images/arima_logo.png" alt="" width="36" height="36">
+        <span>ARIMANIA-KINEN</span>
+      </div>
+      <p class="footer__note">
+        Fan-based community project. Uma Musume: Pretty Derby is a trademark of
+        Cygames, Inc. This site is not affiliated with Cygames.
+      </p>
+      <p class="footer__meta">
+        © <span id="year">2026</span> Arimania-Kinen ·
+        Typography: Fontwork's UD Kakugo Large
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
