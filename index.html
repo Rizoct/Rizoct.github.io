@@ -446,21 +446,6 @@
             position: relative;
         }
 
-        .pricing-card.featured::before {
-            content: attr(data-featured-label);
-            position: absolute;
-            top: -0.7rem;
-            left: 1.2rem;
-            background: var(--accent);
-            color: #fff;
-            font-size: 0.65rem;
-            font-weight: 600;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
-            padding: 0.2rem 0.7rem;
-            border-radius: 30px;
-        }
-
         .pricing-name {
             font-size: 0.75rem;
             font-weight: 600;
@@ -1187,6 +1172,69 @@
                         </p>
                     </div>
                 </div>
+
+                <!-- PRICING -->
+                <section class="pricing-section">
+                    <h2 data-i18n="pricelist_heading">daftar harga</h2>
+                    <div class="pricing-grid">
+                        <!-- 1. Landing Page / Company Profile -->
+                        <article class="pricing-card">
+                            <div class="pricing-name" data-i18n="cat_landing">Landing Page / Company Profile</div>
+                            <div class="pricing-price">
+                                <small data-i18n="starting_from">mulai dari</small>
+                                Rp500.000
+                            </div>
+                            <ul class="pricing-features">
+                                <li data-i18n="cp_static_f1">Desain modern responsif</li>
+                                <li data-i18n="cp_static_f2">Hingga 5 halaman statis</li>
+                                <li data-i18n="cp_static_f3">Setup SEO dasar</li>
+                                <li data-i18n="cp_static_f4">Integrasi kontak &amp; WhatsApp</li>
+                            </ul>
+                            <a href="https://wa.me/6287859925122" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <span data-i18n="request_quote">minta penawaran</span> <span class="arrow">↗</span>
+                            </a>
+                        </article>
+
+                        <!-- 2. E-Commerce -->
+                        <article class="pricing-card featured">
+                            <div class="pricing-name" data-i18n="cat_ecommerce">E-Commerce</div>
+                            <div class="pricing-price">
+                                <small data-i18n="starting_from">mulai dari</small>
+                                Rp2.000.000
+                            </div>
+                            <ul class="pricing-features">
+                                <li data-i18n="ec_std_f1">Sistem keranjang &amp; checkout lengkap</li>
+                                <li data-i18n="ec_std_f2">Galeri produk &amp; kategori</li>
+                                <li data-i18n="ec_std_f3">Dashboard admin</li>
+                                <li data-i18n="ec_std_f4">Payment gateway QRIS dinamis</li>
+                                <li data-i18n="ec_std_f6">Manajemen pesanan</li>
+                            </ul>
+                            <a href="https://wa.me/6287859925122" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <span data-i18n="request_quote">minta penawaran</span> <span class="arrow">↗</span>
+                            </a>
+                        </article>
+
+                        <!-- 3. Custom App -->
+                        <article class="pricing-card">
+                            <div class="pricing-name" data-i18n="cat_custom_app">Custom App</div>
+                            <div class="pricing-price">
+                                Custom
+                                <small data-i18n="custom_msg">chat untuk harga</small>
+                            </div>
+                            <ul class="pricing-features">
+                                <li data-i18n="custom_f1">Point-of-sale &amp; inventori</li>
+                                <li data-i18n="custom_f2">Manajemen role multi-user</li>
+                                <li data-i18n="custom_f3">WhatsApp OTP / Business API</li>
+                                <li data-i18n="custom_f4">Integrasi &amp; laporan custom</li>
+                            </ul>
+                            <a href="https://wa.me/6287859925122" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <span data-i18n="inquire">tanya</span> <span class="arrow">↗</span>
+                            </a>
+                        </article>
+                    </div>
+                    <p class="pricing-note" data-i18n="pricing_note">Harga adalah estimasi awal dalam IDR — penawaran final tergantung fitur, revisi, dan timeline. Domain &amp; hosting ditagih terpisah.</p>
+                </section>
+
                 <!-- footer -->
                 <div class="contact-section">
                     <div class="contact-links">
@@ -1368,6 +1416,9 @@
                 cat_company: "Company Profile",
                 cat_ecommerce: "E-Commerce",
                 cat_custom: "Sistem Custom",
+                cat_landing: "Landing Page / Company Profile",
+                cat_custom_app: "Custom App",
+                custom_msg: "chat untuk harga",
                 starting_from: "mulai dari",
                 cp_static_name: "Static",
                 cp_static_f1: "Desain modern responsif",
@@ -1466,6 +1517,9 @@
                 cat_company: "Company Profile",
                 cat_ecommerce: "E-Commerce",
                 cat_custom: "Custom Systems",
+                cat_landing: "Landing Page / Company Profile",
+                cat_custom_app: "Custom App",
+                custom_msg: "message for pricing",
                 starting_from: "starting from",
                 cp_static_name: "Static",
                 cp_static_f1: "Modern responsive design",
@@ -1525,11 +1579,6 @@
             }
         };
 
-        const featuredLabels = {
-            id: "paling populer",
-            en: "most popular"
-        };
-
         const titleText = {
             id: "Portofolio · Laravel Web Developer",
             en: "Portfolio · Laravel Web Developer"
@@ -1544,11 +1593,6 @@
                     el.textContent = dict[key];
                 }
             });
-
-            const featured = document.querySelector('.pricing-card.featured');
-            if (featured) {
-                featured.setAttribute('data-featured-label', featuredLabels[lang] || featuredLabels.id);
-            }
 
             document.documentElement.lang = lang;
             document.title = titleText[lang] || titleText.id;

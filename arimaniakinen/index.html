@@ -12,6 +12,10 @@
   <link rel="icon" href="assets/images/arima_logo.png">
   <link rel="stylesheet" href="css/style.css">
   <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <!-- three.js for the 3D scroll fly-through (js/track3d.js) -->
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js" } }
+  </script>
 </head>
 <body>
 
@@ -26,6 +30,7 @@
     </a>
     <nav class="nav__links" id="navLinks" aria-label="Main">
       <a href="#about">About</a>
+      <a href="#track">The Track</a>
       <a href="#join" class="btn btn--small btn--gold">Join</a>
     </nav>
     <button class="nav__burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
@@ -68,7 +73,7 @@
                width="360" height="360" fetchpriority="high">
         </div>
         <h1 class="hero__title">ARIMANIA-<span>KINEN</span></h1>
-        <p class="hero__sub">Arimania Kinen is a fan-based community for Uma Musume —<br>where every umamusume's thunder meets a fand's <strong>heart</strong>.</p>
+        <p class="hero__sub">Arimania Kinen is a fan-based community for Uma Musume —<br>where every umamusume's thunder meets a fan's <strong>heart</strong>.</p>
         <div class="hero__cta">
           <a class="btn btn--gold" href="#join">Join the Komunitas</a>
           <a class="btn btn--ghost" href="#about">The story</a>
@@ -85,7 +90,7 @@
       <div class="container">
         <header class="sec-head depth">
           <p class="sec-head__kicker" data-3d>Apa itu Arimania Kinen?</p>
-          <h2 class="sec-head__title" data-3d">Sebuah komunitas Uma Musume, bukan cuma <em>Komunitas</em> biasa,<br>tapi tempat <em>Tongkrongan Trainer</em>.</h2>
+          <h2 class="sec-head__title" data-3d>Sebuah komunitas Uma Musume, bukan cuma <em>Komunitas</em> biasa,<br>tapi tempat <em>Tongkrongan Trainer</em>.</h2>
         </header>
 
         <div class="about__grid">
@@ -120,6 +125,97 @@
               <p>Newcomers and veterans line up in the same starting gate.</p>
             </li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="curb" aria-hidden="true"></div>
+
+    <!-- ============ 3D SCROLL — fly down the 2500m track ============ -->
+    <section class="track3d" id="track" aria-label="Fly through the 2500 metre track">
+      <div class="track3d__sticky">
+        <canvas class="track3d__canvas" id="trackCanvas" aria-hidden="true"></canvas>
+
+        <!-- overlay captions, driven by scroll progress -->
+        <div class="track3d__hud">
+          <p class="track3d__kicker">TURF · 2500m · LONG</p>
+          <div class="track3d__captions">
+            <h2 class="track3d__caption" data-step="0">Down the <em>back straight</em>.</h2>
+            <h2 class="track3d__caption" data-step="1">Pace early, <em>kick late</em>.</h2>
+            <h2 class="track3d__caption" data-step="2">Chase <em>the wire</em>.</h2>
+          </div>
+          <div class="track3d__meter" aria-hidden="true">
+            <span class="track3d__meter-fill" id="trackMeterFill"></span>
+            <span class="track3d__meter-label" id="trackMeterLabel">0m</span>
+          </div>
+        </div>
+
+        <p class="track3d__fallback" id="trackFallback" hidden>
+          2500 metres of turf — scroll to run it.
+        </p>
+      </div>
+    </section>
+
+    <div class="curb" aria-hidden="true"></div>
+
+    <!-- ============ runners — character assets ============ -->
+    <section class="section section--sky" id="runners">
+      <div class="container">
+        <header class="sec-head depth">
+          <p class="sec-head__kicker sec-head__kicker--gold" data-3d>Starting gate</p>
+          <h2 class="sec-head__title" data-3d>Meet <em>the runners</em>.</h2>
+          <p class="sec-head__note" data-3d>Character art drops soon — the slots below are wired and waiting.</p>
+        </header>
+
+        <!--
+          HOW TO ADD CHARACTER ASSETS:
+          1. Drop art into assets/images/characters/
+          2. Set the slot's data-src, e.g. data-src="assets/images/characters/special-week.png"
+          Empty data-src or a missing file → the placeholder stays.
+        -->
+        <div class="runners depth">
+          <figure class="runner" data-3d data-src="">
+            <div class="runner__frame tilt">
+              <img class="runner__img" alt="" hidden>
+              <div class="runner__ph"><span class="runner__num">01</span><span class="runner__hint">ASSET PENDING</span></div>
+            </div>
+            <figcaption>RUNNER 01</figcaption>
+          </figure>
+          <figure class="runner" data-3d data-src="">
+            <div class="runner__frame tilt">
+              <img class="runner__img" alt="" hidden>
+              <div class="runner__ph"><span class="runner__num">02</span><span class="runner__hint">ASSET PENDING</span></div>
+            </div>
+            <figcaption>RUNNER 02</figcaption>
+          </figure>
+          <figure class="runner" data-3d data-src="">
+            <div class="runner__frame tilt">
+              <img class="runner__img" alt="" hidden>
+              <div class="runner__ph"><span class="runner__num">03</span><span class="runner__hint">ASSET PENDING</span></div>
+            </div>
+            <figcaption>RUNNER 03</figcaption>
+          </figure>
+          <figure class="runner" data-3d data-src="">
+            <div class="runner__frame tilt">
+              <img class="runner__img" alt="" hidden>
+              <div class="runner__ph"><span class="runner__num">04</span><span class="runner__hint">ASSET PENDING</span></div>
+            </div>
+            <figcaption>RUNNER 04</figcaption>
+          </figure>
+          <figure class="runner" data-3d data-src="">
+            <div class="runner__frame tilt">
+              <img class="runner__img" alt="" hidden>
+              <div class="runner__ph"><span class="runner__num">05</span><span class="runner__hint">ASSET PENDING</span></div>
+            </div>
+            <figcaption>RUNNER 05</figcaption>
+          </figure>
+          <figure class="runner" data-3d data-src="">
+            <div class="runner__frame tilt">
+              <img class="runner__img" alt="" hidden>
+              <div class="runner__ph"><span class="runner__num">06</span><span class="runner__hint">ASSET PENDING</span></div>
+            </div>
+            <figcaption>RUNNER 06</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -167,5 +263,6 @@
   </footer>
 
   <script src="js/main.js" defer></script>
+  <script type="module" src="js/track3d.js"></script>
 </body>
 </html>
