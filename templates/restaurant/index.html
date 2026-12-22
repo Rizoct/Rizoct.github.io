@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>BARA — Dapur &amp; Ruang // House Book</title>
+    <meta
+      name="description"
+      content="BARA, a wood-fired kitchen in Bandung. Identity, hours and the full menu, set inside a book you can flip."
+    />
+    <meta name="theme-color" content="#16110d" />
+    <meta property="og:title" content="BARA — Dapur &amp; Ruang" />
+    <meta property="og:description" content="Fire, salt and time. The house book of BARA, Bandung." />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,400&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316110d'/%3E%3Cpath d='M32 12c7 8 12 13 12 21a12 12 0 0 1-24 0c0-5 3-8 6-12 1 3 3 4 5 5-1-6 0-10 1-14z' fill='%23c96a34'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+
+  <body>
+    <div class="table-glow" aria-hidden="true"></div>
+
+    <!-- ══════════ CHROME ══════════ -->
+    <header class="topbar">
+      <a class="mark" href="#book">
+        <span class="mark-glyph" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3c4 5 7 8 7 12a7 7 0 0 1-14 0c0-3 2-5 4-7 .6 1.8 1.6 2.6 3 3.2C11.4 8.4 11.6 5.6 12 3Z" /></svg>
+        </span>
+        <span class="mark-word">BARA<em>dapur &amp; ruang</em></span>
+      </a>
+      <nav class="topbar-links">
+        <a href="tel:+6281219194477">+62 812 1919 4477</a>
+        <span class="dot" aria-hidden="true"></span>
+        <a href="mailto:halo@bara.id">halo@bara.id</a>
+      </nav>
+    </header>
+
+    <!-- ══════════ THE BOOK ══════════ -->
+    <main class="stage" id="stage">
+      <div class="book is-closed" id="book" aria-label="BARA house book">
+        <!-- inside back board, revealed on the last leaf -->
+        <div class="board" aria-hidden="true">
+          <span class="board-grain"></span>
+        </div>
+
+        <!-- ─────────── LEAF 0 · cover / the house ─────────── -->
+        <div class="page" data-leaf="0">
+          <div class="face face-front">
+            <div class="sheet sheet-cover">
+              <span class="cover-edge" aria-hidden="true"></span>
+              <span class="cover-grain" aria-hidden="true"></span>
+              <div class="cover-in">
+                <p class="cover-est">Est. MMXIX · Bandung</p>
+                <h1 class="cover-title">BARA</h1>
+                <p class="cover-sub">dapur &amp; ruang</p>
+                <span class="cover-rule" aria-hidden="true"><i></i><b>✦</b><i></i></span>
+                <p class="cover-line">wood fire, salt &amp; time</p>
+                <p class="cover-foot">Menu &amp; House Book</p>
+              </div>
+              <span class="cover-seal" aria-hidden="true">open</span>
+            </div>
+          </div>
+          <div class="face face-back">
+            <div class="sheet sheet-paper sheet-left">
+              <span class="folio">02</span>
+              <p class="kicker">The house — si rumah</p>
+              <h2 class="head">We cook with<br />what the fire gives.</h2>
+              <div class="prose">
+                <p class="drop">
+                  Bara opened in 2019 with one clay oven and a stubborn opinion:
+                  coconut shell charcoal tastes better than gas. It does. It also
+                  costs us four hours of tending a day, and we have never once
+                  regretted it.
+                </p>
+                <p>
+                  Everything on these pages meets flame, smoke or ash before it
+                  reaches the table. We buy from the morning market on Jl.
+                  Cimanuk and from three farms we can name. The menu moves when
+                  the market moves — these prices are in thousands of rupiah and
+                  they are honest.
+                </p>
+                <p class="sign">— Nurul &amp; Adi, kitchen</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ─────────── LEAF 1 · facts / index ─────────── -->
+        <div class="page" data-leaf="1">
+          <div class="face face-front">
+            <div class="sheet sheet-paper sheet-right">
+              <span class="folio">03</span>
+              <p class="kicker">Practical — fakta</p>
+              <h2 class="head">Find us, book us.</h2>
+              <ul class="facts">
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11Z" /><circle cx="12" cy="10" r="2.6" /></svg>
+                  <div><b>Address</b><span>Jl. Cimanuk No. 14, Bandung</span></div>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="M12 7v5.2l3.4 2" /></svg>
+                  <div><b>Hours</b><span>Tue–Sun, 17:00 – 23:00 · closed Monday</span></div>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5h14v10H10l-4 3.5v-3.5H5z" /></svg>
+                  <div><b>Reservations</b><span>+62 812 1919 4477 · halo@bara.id</span></div>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18c2.5-3 5-4.5 8-4.5S17.5 15 20 18" /><circle cx="12" cy="8" r="3.4" /></svg>
+                  <div><b>Room</b><span>34 seats, plus 8 at the fire counter</span></div>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="1" /><path d="M4 10h16" /></svg>
+                  <div><b>Pay</b><span>Cash, QRIS, cards · no service charge</span></div>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5 14.2 9l5 .7-3.6 3.5.9 5-4.5-2.4L7.5 18.2l.9-5L4.8 9.7l5-.7Z" /></svg>
+                  <div><b>Notice</b><span>Parties of 6+ need 48 hours</span></div>
+                </li>
+              </ul>
+              <p class="note">Kitchen stops taking orders at 22:15. Walk in before 19:00 and you will usually get a table.</p>
+            </div>
+          </div>
+          <div class="face face-back">
+            <div class="sheet sheet-paper sheet-left">
+              <span class="folio">04</span>
+              <p class="kicker">Daftar isi</p>
+              <h2 class="head">What is in here.</h2>
+              <ol class="index">
+                <li><a href="#leaf-2"><span>Pembuka</span><i></i><b>05</b></a></li>
+                <li><a href="#leaf-2"><span>Dari Bara</span><i></i><b>06</b></a></li>
+                <li><a href="#leaf-3"><span>Nasi &amp; Pendamping</span><i></i><b>07</b></a></li>
+                <li><a href="#leaf-3"><span>Manis</span><i></i><b>08</b></a></li>
+                <li><a href="#leaf-4"><span>Minum</span><i></i><b>09</b></a></li>
+                <li><a href="#leaf-4"><span>Reserve</span><i></i><b>10</b></a></li>
+              </ol>
+              <span class="ornament" aria-hidden="true">
+                <svg viewBox="0 0 120 24"><path d="M4 12h34M82 12h34" /><path d="M60 4c4.5 5 7.5 8 7.5 12a7.5 7.5 0 0 1-15 0c0-4 3-7 7.5-12Z" /><path d="M46 12c3-2.6 6-2.6 9 0M65 12c3 2.6 6 2.6 9 0" /></svg>
+              </span>
+              <p class="note">Prices are in thousands of rupiah, tax included. Ask us about allergens — we would rather explain than guess.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ─────────── LEAF 2 · pembuka / dari bara ─────────── -->
+        <div class="page" data-leaf="2" id="leaf-2">
+          <div class="face face-front">
+            <div class="sheet sheet-paper sheet-right">
+              <span class="folio">05</span>
+              <p class="kicker">01 — Pembuka</p>
+              <h2 class="head">To begin</h2>
+              <p class="note note-top">Small plates, meant for the middle of the table.</p>
+              <ul class="menu">
+                <li>
+                  <div class="row"><h3>Rujak Pepaya Muda</h3><span class="lead"></span><b class="price">65</b></div>
+                  <p>green papaya, tamarind, palm sugar, bird's eye chilli</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Sate Lilit Ayam</h3><span class="lead"></span><b class="price">75</b></div>
+                  <p>minced chicken wrapped around lemongrass, grilled over embers</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Udang Dabu</h3><span class="lead"></span><b class="price">120</b></div>
+                  <p>prawn over fire, tomato–lime dabu-dabu, fried shallot</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Dadar Bawang</h3><span class="lead"></span><b class="price">55</b></div>
+                  <p>crisp onion omelette, green sambal, a squeeze of lime</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Kerupuk &amp; Sambal</h3><span class="lead"></span><b class="price">30</b></div>
+                  <p>house prawn crackers, three sambals, roasted peanut</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="face face-back">
+            <div class="sheet sheet-paper sheet-left">
+              <span class="folio">06</span>
+              <p class="kicker">02 — Dari Bara</p>
+              <h2 class="head">From the fire</h2>
+              <p class="note note-top">Coconut shell charcoal, tended by hand from 14:00.</p>
+              <ul class="menu">
+                <li>
+                  <div class="row"><h3>Iga Bakar Bara</h3><span class="lead"></span><b class="price">185</b></div>
+                  <p>beef short rib, kecap and tamarind, six hours low and slow</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Ayam Taliwang</h3><span class="lead"></span><b class="price">140</b></div>
+                  <p>grilled half chicken, chilli–shrimp paste glaze, coconut</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Rendang Bakar</h3><span class="lead"></span><b class="price">165</b></div>
+                  <p>smoked beef rendang finished over flame, crisp cassava</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Nila Panggang Dabu</h3><span class="lead"></span><b class="price">135</b></div>
+                  <p>whole river tilapia, banana leaf, lime and basil</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Jamur Bakar Sambal Matah</h3><span class="lead"></span><b class="price">95</b></div>
+                  <p>oyster mushrooms, raw shallot sambal, coconut oil — vegan</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ─────────── LEAF 3 · nasi / manis ─────────── -->
+        <div class="page" data-leaf="3" id="leaf-3">
+          <div class="face face-front">
+            <div class="sheet sheet-paper sheet-right">
+              <span class="folio">07</span>
+              <p class="kicker">03 — Nasi &amp; Pendamping</p>
+              <h2 class="head">Rice &amp; sides</h2>
+              <p class="note note-top">The rice is cooked in the mouth of the oven.</p>
+              <ul class="menu">
+                <li>
+                  <div class="row"><h3>Nasi Ulam</h3><span class="lead"></span><b class="price">40</b></div>
+                  <p>kemangi, toasted coconut, toasted rice</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Nasi Putih / Nasi Uduk</h3><span class="lead"></span><b class="price">35</b></div>
+                  <p>plain or coconut, whichever the table prefers</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Sayur Lodeh</h3><span class="lead"></span><b class="price">45</b></div>
+                  <p>young jackfruit, long bean, coconut broth</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Telur Dadar Padang</h3><span class="lead"></span><b class="price">50</b></div>
+                  <p>thick, crisp at the edges, green chilli on the side</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Sambal, three ways</h3><span class="lead"></span><b class="price">20</b></div>
+                  <p>terasi, matah and roasted tomato — refills are free</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="face face-back">
+            <div class="sheet sheet-paper sheet-left">
+              <span class="folio">08</span>
+              <p class="kicker">04 — Manis</p>
+              <h2 class="head">Something sweet</h2>
+              <p class="note note-top">Palm sugar from Kalimantan, coconut from the next road over.</p>
+              <ul class="menu">
+                <li>
+                  <div class="row"><h3>Pisang Bakar Srikaya</h3><span class="lead"></span><b class="price">55</b></div>
+                  <p>grilled banana, warm srikaya custard, sesame</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Kolak Pisang</h3><span class="lead"></span><b class="price">45</b></div>
+                  <p>banana in palm sugar and coconut milk, served warm</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Es Krim Santan Pandan</h3><span class="lead"></span><b class="price">50</b></div>
+                  <p>coconut ice cream, pandan, crushed palm sugar</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Es Cendol Kopi</h3><span class="lead"></span><b class="price">45</b></div>
+                  <p>rice-flour cendol, iced milk, a shot of house robusta</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Serabi Pandan</h3><span class="lead"></span><b class="price">40</b></div>
+                  <p>small rice-flour cakes from the clay oven, palm sugar syrup</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Bubur Sumsum</h3><span class="lead"></span><b class="price">45</b></div>
+                  <p>rice porridge, thick coconut cream, palm sugar — served warm</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ─────────── LEAF 4 · minum / reserve ─────────── -->
+        <div class="page" data-leaf="4" id="leaf-4">
+          <div class="face face-front">
+            <div class="sheet sheet-paper sheet-right">
+              <span class="folio">09</span>
+              <p class="kicker">05 — Minum</p>
+              <h2 class="head">To drink</h2>
+              <p class="note note-top">Coffee roasted two streets away, poured all night.</p>
+              <ul class="menu">
+                <li>
+                  <div class="row"><h3>Kopi Susu Aren</h3><span class="lead"></span><b class="price">30</b></div>
+                  <p>robusta, condensed milk, palm sugar syrup, ice</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Teh Melati Panas</h3><span class="lead"></span><b class="price">20</b></div>
+                  <p>jasmine tea, glass pot, unlimited top-ups</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Es Jeruk Nipis</h3><span class="lead"></span><b class="price">25</b></div>
+                  <p>lime, soda, a pinch of salt</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Pandan Arak Highball</h3><span class="lead"></span><b class="price">85</b></div>
+                  <p>Balinese arak, pandan syrup, soda — 18+ only</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Anggur Kelapa</h3><span class="lead"></span><b class="price">60</b></div>
+                  <p>young coconut wine, served cold, 200ml</p>
+                </li>
+                <li>
+                  <div class="row"><h3>Bir Lokal, draught</h3><span class="lead"></span><b class="price">45</b></div>
+                  <p>whatever Bandung is pouring that week</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="face face-back">
+            <div class="sheet sheet-paper sheet-left">
+              <span class="folio">10</span>
+              <p class="kicker">Reserve — pesan</p>
+              <h2 class="head">Hold a table.</h2>
+              <ol class="steps">
+                <li><b>01</b><span>Call after 14:00, or write any time. We answer before service, not during it.</span></li>
+                <li><b>02</b><span>Tell us the party, the hour and anything you cannot eat.</span></li>
+                <li><b>03</b><span>We hold tables for 15 minutes. After that the fire keeps going without you.</span></li>
+              </ol>
+              <div class="reserve-lines">
+                <a href="tel:+6281219194477">+62 812 1919 4477</a>
+                <a href="mailto:halo@bara.id">halo@bara.id</a>
+                <a href="https://instagram.com/bara.dapur" target="_blank" rel="noreferrer">@bara.dapur</a>
+              </div>
+              <span class="stamp" aria-hidden="true">sejak<br />2019</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ─────────── LEAF 5 · colophon / back cover ─────────── -->
+        <div class="page" data-leaf="5">
+          <div class="face face-front">
+            <div class="sheet sheet-paper sheet-right">
+              <span class="folio">11</span>
+              <p class="kicker">Colophon</p>
+              <h2 class="head">How we cook.</h2>
+              <ul class="creed">
+                <li><b>Fire only.</b> No gas in the kitchen. Charcoal, wood and a clay oven.</li>
+                <li><b>Named farms.</b> Three suppliers, all within 60km, all visited monthly.</li>
+                <li><b>No shortcuts.</b> Stocks start at 07:00. Rendang takes four hours whether anyone is waiting or not.</li>
+                <li><b>Say it aloud.</b> Tell us about allergies and we will tell you honestly what we can do.</li>
+              </ul>
+              <p class="note">Set in Fraunces and Archivo. Printed in Bandung on 120gsm cream stock. This book is revised whenever the market is.</p>
+            </div>
+          </div>
+          <div class="face face-back">
+            <div class="sheet sheet-cover sheet-back-cover">
+              <span class="cover-grain" aria-hidden="true"></span>
+              <div class="cover-in">
+                <span class="back-glyph" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 3c4 5 7 8 7 12a7 7 0 0 1-14 0c0-3 2-5 4-7 .6 1.8 1.6 2.6 3 3.2C11.4 8.4 11.6 5.6 12 3Z" /></svg>
+                </span>
+                <p class="back-word">BARA</p>
+                <p class="cover-line">dapur &amp; ruang · bandung</p>
+                <p class="cover-foot">bara.id</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="hint" id="hint"><span>Click the cover to open the book</span></p>
+    </main>
+
+    <!-- ══════════ CONTROLS ══════════ -->
+    <nav class="controls" aria-label="Book navigation">
+      <button class="ctrl" id="prev" type="button" aria-label="Previous page" disabled>
+        <span aria-hidden="true">◀</span> prev
+      </button>
+      <div class="pager" id="pager" aria-live="polite">
+        <span class="pager-folio" id="pager-folio">cover</span>
+        <span class="pager-dots" id="pager-dots" aria-hidden="true"></span>
+      </div>
+      <button class="ctrl" id="next" type="button" aria-label="Next page">
+        next <span aria-hidden="true">▶</span>
+      </button>
+    </nav>
+
+    <script src="script.js"></script>
+  </body>
+</html>
