@@ -1,0 +1,2445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guna Raya Mebel & Interior · Design & Craft</title>
+  <meta name="description" content="Guna Raya Mebel & Interior: workshop mebel custom dan jasa interior di Wagir, Kabupaten Malang. Kitchen set, kamar tidur, ruang keluarga, hingga interior kafe dan ruang usaha.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <style>
+    /* Hallmark · edit run · add profil perusahaan and visi misi to an existing one-page site — kept the project's own system: Syne / DM Sans / DM Mono, the --gold accent, the tracked mono label voice
+     * critique: fixed on the way through — overflow-x clip on html and body, an instant focus-visible ring, a prefers-reduced-motion fallback, minmax(0, …) on the new image tracks */
+    /* Hallmark · waive 24b · new sections measure 14, 22 and 26 pixels, the same rhythm as the hours list and the accordion beside them · spacing follows that detail rather than introducing a second scale */
+    :root {
+      --bg: #f7f4ef;
+      --bg-2: #efeae2;
+      --bg-3: #e7e0d6;
+      --line: #d8cfc3;
+      --text: #1f1a16;
+      --text-soft: #6b6058;
+      --gold: #a98358;
+      --gold-soft: #c8a97e;
+      --accent: #c1522e;
+      --wa: #25d366;
+      --font-display: 'Syne', sans-serif;
+      --font-body: 'DM Sans', sans-serif;
+      --font-mono: 'DM Mono', monospace;
+      --nav-veil: rgba(247, 244, 239, 0.82);
+      --line-soft: #e3dbd0;
+      --frame: rgba(255, 255, 255, 0.35);
+      --scrim: rgba(31, 26, 22, 0.32);
+      --scrim-strong: rgba(31, 26, 22, 0.72);
+      --shadow-lift: rgba(31, 26, 22, 0.5);
+      --on-wa: #f4fdf7;
+      --wa-deep: #1ebe5b;
+      --wa-glow: rgba(37, 211, 102, 0.6);
+      --wa-glow-strong: rgba(37, 211, 102, 0.75);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    .wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* ---------- NAV ---------- */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      padding: 22px 0;
+      background: var(--nav-veil);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.3s, padding 0.3s;
+    }
+
+    .nav.scrolled {
+      border-bottom-color: var(--line);
+      padding: 14px 0;
+    }
+
+    .nav .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-img {
+      width: 42px;
+      height: 42px;
+      position: relative;
+      display: block;
+      overflow: hidden;
+      border-radius: 50%;
+      border: 1px solid var(--gold);
+      background: var(--bg);
+      flex-shrink: 0;
+    }
+
+    .logo-img img {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 120%;
+      height: 120%;
+      max-width: none;
+      transform: translate(-50%, -50%);
+      object-fit: cover;
+    }
+
+    .logo-text {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.06em;
+      line-height: 1.15;
+      text-transform: uppercase;
+    }
+
+    .logo-text small {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.22em;
+      color: var(--gold);
+      font-weight: 400;
+      margin-top: 3px;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-soft);
+      transition: color 0.2s;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-cta {
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 10px 22px;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 500;
+      transition: background 0.2s, color 0.2s;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      background: var(--gold);
+      color: var(--bg);
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding-top: 140px;
+      padding-bottom: 60px;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-bg-mark {
+      position: absolute;
+      top: 50%;
+      right: -4vw;
+      transform: translateY(-50%);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(18rem, 40vw, 34rem);
+      line-height: 0.8;
+      color: transparent;
+      -webkit-text-stroke: 1px var(--line-soft);
+      user-select: none;
+      pointer-events: none;
+      z-index: 0;
+      letter-spacing: -0.04em;
+    }
+
+    .hero .wrap {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 34px;
+    }
+
+    .hero-tag::before {
+      content: "";
+      width: 44px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    .hero-main {
+      display: flex;
+      align-items: flex-end;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    .hero-main h1 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(3rem, 8vw, 7rem);
+      line-height: 0.94;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      margin-bottom: 44px;
+      max-width: 1000px;
+      flex: 1 1 500px;
+    }
+
+    .hero-main h1 .accent {
+      color: var(--gold);
+      font-style: italic;
+      font-weight: 500;
+      text-transform: lowercase;
+      font-size: 0.7em;
+      letter-spacing: 0;
+    }
+
+    .hero-image {
+      flex: 0 1 560px;
+      min-width: 400px;
+      margin-bottom: 44px;
+      position: relative;
+    }
+
+    /* stacked carousel: centre card on top, side cards half-hidden behind it */
+    .hero-stack {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 8 / 5;
+    }
+
+    .stack-card {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      width: 50%;
+      aspect-ratio: 4 / 5;
+      padding: 0;
+      border: 1px solid var(--line);
+      background: var(--bg-2);
+      overflow: hidden;
+      cursor: pointer;
+      appearance: none;
+      -webkit-appearance: none;
+      transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1),
+                  box-shadow 0.6s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .stack-card.pos-left {
+      transform: translateX(-100%);
+      z-index: 1;
+    }
+
+    .stack-card.pos-center {
+      transform: translateX(-50%);
+      z-index: 3;
+      cursor: default;
+      box-shadow: 0 30px 60px -28px var(--shadow-lift);
+    }
+
+    .stack-card.pos-right {
+      transform: translateX(0);
+      z-index: 1;
+    }
+
+    .stack-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: saturate(0.9) contrast(1.02);
+      transition: transform 0.6s ease;
+    }
+
+    .stack-card:hover img {
+      transform: scale(1.04);
+    }
+
+    /* inner frame line (same look as the old hero frame) */
+    .stack-card::after {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border: 1px solid var(--frame);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    /* dim the side cards so the centre pops — clear on hover, they are clickable */
+    .stack-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--scrim);
+      opacity: 0;
+      transition: opacity 0.5s ease;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .stack-card.pos-left::before,
+    .stack-card.pos-right::before {
+      opacity: 1;
+    }
+
+    .stack-card.pos-left:hover::before,
+    .stack-card.pos-right:hover::before {
+      opacity: 0;
+    }
+
+    .hero-image-caption {
+      margin-top: 12px;
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-soft);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      transition: opacity 0.2s ease;
+    }
+
+    .hero-image-caption.is-fading {
+      opacity: 0;
+    }
+
+    .hero-image-caption span:last-child {
+      color: var(--gold);
+    }
+
+    .hero-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 40px;
+      border-top: 1px solid var(--line);
+      padding-top: 34px;
+    }
+
+    .hero-desc {
+      max-width: 440px;
+      color: var(--text-soft);
+      font-size: 1rem;
+      font-weight: 300;
+      line-height: 1.7;
+    }
+
+    .hero-desc strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .hero-cta {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--bg);
+      padding: 16px 32px;
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: background 0.2s;
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-soft);
+    }
+
+    .btn-line {
+      border: 1px solid var(--line);
+      color: var(--text);
+      padding: 15px 28px;
+      font-weight: 500;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .btn-line:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    /* ---------- MARQUEE ---------- */
+    .marquee {
+      border-bottom: 1px solid var(--line);
+      overflow: hidden;
+      background: var(--bg-2);
+      padding: 20px 0;
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 0;
+      width: max-content;
+      animation: scroll 32s linear infinite;
+    }
+
+    .marquee-item {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-soft);
+      padding: 0 36px;
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      white-space: nowrap;
+    }
+
+    .marquee-item::after {
+      content: "◆";
+      color: var(--gold);
+      font-size: 0.7rem;
+    }
+
+    @keyframes scroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* ---------- INFO GRID ---------- */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-bottom: 1px solid var(--line);
+    }
+
+    .info-cell {
+      padding: 44px 36px;
+      border-right: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .info-cell:last-child {
+      border-right: none;
+    }
+
+    .info-label {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .info-value {
+      font-size: 0.95rem;
+      color: var(--text);
+      line-height: 1.65;
+      font-weight: 300;
+    }
+
+    .info-value a {
+      border-bottom: 1px solid var(--line);
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .info-value a:hover {
+      color: var(--gold);
+      border-color: var(--gold);
+    }
+
+    .info-value .big {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      display: block;
+      margin-top: 2px;
+    }
+
+    /* social links list */
+    .social-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .social-list a {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.95rem;
+      color: var(--text);
+      border-bottom: 1px solid var(--line);
+      padding: 2px 0;
+      transition: color 0.2s, border-color 0.2s;
+      width: fit-content;
+    }
+
+    .social-list a:hover {
+      color: var(--gold);
+      border-color: var(--gold);
+    }
+
+    .social-list svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      color: var(--gold);
+    }
+
+    /* ---------- SECTION ---------- */
+    .section {
+      padding: 110px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin-bottom: 60px;
+    }
+
+    .section-top .left {
+      max-width: 560px;
+    }
+
+    .section-num {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 18px;
+    }
+
+    .section h2 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(2.2rem, 4.4vw, 3.6rem);
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      text-wrap: balance;
+    }
+
+    .section h2 em {
+      font-style: italic;
+      font-weight: 500;
+      text-transform: lowercase;
+      color: var(--gold);
+    }
+
+    .section-top .right {
+      max-width: 340px;
+      color: var(--text-soft);
+      font-size: 0.95rem;
+      font-weight: 300;
+      padding-top: 34px;
+    }
+
+    /* ---------- ACCORDION SERVICES ---------- */
+    .accordion {
+      border-top: 1px solid var(--line);
+    }
+
+    .acc-item {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .acc-head {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      padding: 32px 8px;
+      cursor: pointer;
+      transition: background 0.2s, padding-left 0.25s;
+    }
+
+    .acc-head:hover {
+      background: var(--bg-2);
+      padding-left: 20px;
+    }
+
+    .acc-index {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--gold);
+      min-width: 40px;
+    }
+
+    .acc-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.2rem, 2.2vw, 1.7rem);
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      flex: 1;
+      transition: color 0.2s;
+    }
+
+    .acc-head:hover .acc-title {
+      color: var(--gold);
+    }
+
+    .acc-icon {
+      width: 38px;
+      height: 38px;
+      border: 1px solid var(--line);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      position: relative;
+      transition: transform 0.3s ease, border-color 0.2s, background 0.2s;
+      color: var(--text-soft);
+    }
+
+    .acc-head:hover .acc-icon {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .acc-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+    }
+
+    .acc-body-inner {
+      padding: 0 8px 34px 76px;
+      color: var(--text-soft);
+      font-size: 0.98rem;
+      font-weight: 300;
+      line-height: 1.75;
+      max-width: 720px;
+    }
+
+    .acc-body-inner strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .acc-item.open .acc-body {
+      max-height: 300px;
+    }
+
+    .acc-item.open .acc-icon {
+      transform: rotate(45deg);
+      border-color: var(--gold);
+      background: var(--gold);
+      color: var(--bg);
+    }
+
+    /* ---------- GALLERY ---------- */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-auto-rows: 220px;
+      gap: 16px;
+    }
+
+    /* Backfills empty cells so mixed tile sizes never leave gaps */
+    .gallery-grid.dense {
+      grid-auto-flow: dense;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      background: var(--bg-2);
+      border: 1px solid var(--line);
+    }
+
+    .gallery-item.tall {
+      grid-row: span 2;
+    }
+
+    .gallery-item.wide {
+      grid-column: span 2;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: saturate(0.92) contrast(1.02);
+      transition: transform 0.6s ease, filter 0.4s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.04);
+      filter: saturate(1) contrast(1.04);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 18px 18px 14px;
+      background: linear-gradient(to top, var(--scrim-strong), transparent);
+      color: #f7f4ef;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .gallery-item:hover .gallery-caption {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .gallery-caption strong {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 0.9rem;
+      letter-spacing: 0.02em;
+    }
+
+    .gallery-caption span {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+    }
+
+    .gallery-note {
+      margin-top: 32px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-soft);
+    }
+
+    .gallery-note::before {
+      content: "";
+      width: 44px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    .gallery-note a {
+      color: var(--gold);
+      border-bottom: 1px solid var(--gold);
+      transition: color 0.2s;
+    }
+
+    .gallery-note a:hover {
+      color: var(--text);
+      border-color: var(--text);
+    }
+
+    /* ---------- WORK GRID (PENGERJAAN) ---------- */
+    .work-grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .work-grid.pengerjaan {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .work-grid.pengerjaan .work-item {
+      aspect-ratio: 3 / 4;
+    }
+
+    /* ---------- IMAGE SLIDER (custom-spaces template, restyled) ---------- */
+    .slider {
+      position: relative;
+      overflow: hidden;
+      padding: 32px 0 24px;
+      background: var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .slider .mask {
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 80px;
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    .slider .mask svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+      fill: var(--bg);
+    }
+
+    .slider .mask.t {
+      top: 0;
+    }
+
+    .slider .mask.b {
+      bottom: 0;
+    }
+
+    .slider .track {
+      display: flex;
+      width: max-content;
+      gap: 12px;
+      padding: 16px 0;
+      user-select: none;
+      -webkit-user-select: none;
+      cursor: grab;
+      will-change: transform;
+      touch-action: pan-y;
+    }
+
+    .slider .track.drag {
+      cursor: grabbing;
+    }
+
+    .slider .slide {
+      width: 240px;
+      height: 320px;
+      flex-shrink: 0;
+      border-radius: 16px;
+      overflow: hidden;
+      background: var(--bg-2);
+      border: 1px solid var(--line);
+    }
+
+    .slider .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      pointer-events: none;
+    }
+
+    @media (min-width: 640px) {
+      .slider .mask {
+        height: 100px;
+      }
+      .slider .track {
+        gap: 16px;
+      }
+      .slider .slide {
+        width: 320px;
+        height: 512px;
+      }
+    }
+
+    /* ---------- HOURS ---------- */
+    .hours-wrap {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .hours-left h2 {
+      margin-bottom: 24px;
+    }
+
+    .hours-left p {
+      color: var(--text-soft);
+      font-weight: 300;
+      max-width: 360px;
+      margin-bottom: 36px;
+    }
+
+    .hours-list {
+      border-top: 1px solid var(--line);
+    }
+
+    .hours-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+      gap: 16px;
+      transition: padding-left 0.2s;
+    }
+
+    .hours-item:hover {
+      padding-left: 10px;
+    }
+
+    .hours-item .day {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .hours-item .day .code {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      color: var(--gold);
+      font-weight: 400;
+      letter-spacing: 0.1em;
+    }
+
+    .hours-item .time {
+      font-family: var(--font-mono);
+      font-size: 0.88rem;
+      color: var(--text-soft);
+      letter-spacing: 0.02em;
+    }
+
+    .hours-item .time.closed {
+      color: var(--accent);
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .hours-item.today {
+      background: var(--bg-2);
+      border-bottom-color: var(--gold);
+      padding-left: 16px;
+      padding-right: 16px;
+      margin: 0 -16px;
+    }
+
+    .hours-note {
+      margin-top: 26px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 0.82rem;
+      color: var(--text-soft);
+      font-weight: 300;
+      line-height: 1.6;
+    }
+
+    .hours-note svg {
+      color: var(--gold);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* ---------- CTA ---------- */
+    .cta {
+      padding: 120px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      background: var(--bg-2);
+    }
+
+    .cta::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 700px;
+      height: 700px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .cta::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 460px;
+      height: 460px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .cta .wrap {
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta-label {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 26px;
+    }
+
+    .cta h2 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(2.4rem, 6vw, 4.6rem);
+      line-height: 0.98;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      margin-bottom: 30px;
+    }
+
+    .cta h2 em {
+      font-style: italic;
+      font-weight: 500;
+      text-transform: lowercase;
+      color: var(--gold);
+    }
+
+    .cta p {
+      color: var(--text-soft);
+      max-width: 480px;
+      margin: 0 auto 44px;
+      font-weight: 300;
+    }
+
+    .cta-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      font-family: var(--font-display);
+      font-size: clamp(1.3rem, 2.6vw, 1.9rem);
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      padding: 22px 48px;
+      border: 1px solid var(--gold);
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .cta-phone:hover {
+      background: var(--gold);
+      color: var(--bg);
+    }
+
+    .cta-phone svg {
+      flex-shrink: 0;
+    }
+
+    .cta-sub {
+      margin-top: 26px;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-soft);
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 60px 0 34px;
+      background: var(--bg);
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 44px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .footer-brand span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      letter-spacing: 0.24em;
+      color: var(--gold);
+      font-weight: 400;
+      margin-top: 6px;
+    }
+
+    .footer-desc {
+      color: var(--text-soft);
+      font-size: 0.9rem;
+      font-weight: 300;
+      max-width: 320px;
+      line-height: 1.7;
+      margin-top: 16px;
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 18px;
+      font-weight: 400;
+    }
+
+    .footer-col p {
+      color: var(--text-soft);
+      font-size: 0.9rem;
+      font-weight: 300;
+      line-height: 1.75;
+    }
+
+    .footer-col a {
+      color: var(--text);
+      transition: color 0.2s;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .footer-col a:hover {
+      color: var(--gold);
+      border-color: var(--gold);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      color: var(--text-soft);
+      text-transform: uppercase;
+    }
+
+    /* ---------- FLOATING WHATSAPP ---------- */
+    .wa-float {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 200;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--wa);
+      color: var(--on-wa);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px -6px var(--wa-glow);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.2s;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .wa-float:hover {
+      transform: scale(1.08);
+      box-shadow: 0 12px 32px -6px var(--wa-glow-strong);
+      background: var(--wa-deep);
+    }
+
+    .wa-float svg {
+      width: 30px;
+      height: 30px;
+      flex-shrink: 0;
+    }
+
+    .wa-float::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 2px solid var(--wa);
+      animation: wa-pulse 2.2s ease-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes wa-pulse {
+      0% { transform: scale(1); opacity: 0.7; }
+      70% { transform: scale(1.5); opacity: 0; }
+      100% { transform: scale(1.5); opacity: 0; }
+    }
+
+    /* ---------- PROFIL PERUSAHAAN ---------- */
+    .profil-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+      gap: 64px;
+      align-items: start;
+    }
+
+    .profil-figure {
+      margin: 0;
+      border: 1px solid var(--line);
+      background: var(--bg-2);
+      overflow: hidden;
+    }
+
+    .profil-figure img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+      filter: saturate(0.92) contrast(1.02);
+    }
+
+    .profil-figure figcaption {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      border-top: 1px solid var(--line);
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-soft);
+    }
+
+    .profil-figure figcaption span:last-child {
+      color: var(--gold);
+    }
+
+    .profil-body p {
+      color: var(--text-soft);
+      font-size: 1rem;
+      font-weight: 300;
+      line-height: 1.75;
+      margin-bottom: 22px;
+    }
+
+    .profil-body p strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .profil-facts {
+      margin: 34px 0 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .profil-fact {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 24px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+      transition: padding-left 0.2s;
+    }
+
+    .profil-fact:hover {
+      padding-left: 10px;
+    }
+
+    .profil-fact dt {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .profil-fact dd {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--text);
+      font-weight: 300;
+      text-align: right;
+      line-height: 1.5;
+    }
+
+    /* ---------- VISI & MISI ---------- */
+    .vm-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .vm-label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 22px;
+    }
+
+    .vm-visi {
+      border-top: 2px solid var(--gold);
+      padding-top: 26px;
+    }
+
+    .vm-statement {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+
+    .vm-list {
+      list-style: none;
+      border-top: 1px solid var(--line);
+    }
+
+    .vm-item {
+      display: flex;
+      gap: 24px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+      transition: padding-left 0.2s;
+    }
+
+    .vm-item:hover {
+      padding-left: 10px;
+    }
+
+    .vm-index {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--gold);
+      flex-shrink: 0;
+      padding-top: 4px;
+    }
+
+    .vm-item p {
+      color: var(--text-soft);
+      font-size: 0.98rem;
+      font-weight: 300;
+      line-height: 1.7;
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    /* seven nav links need tighter spacing before they drop out at 1024 */
+    @media (max-width: 1180px) {
+      .nav .wrap {
+        gap: 16px;
+      }
+      .nav-right {
+        gap: 20px;
+      }
+      .nav-links {
+        gap: 18px;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .nav-links {
+        display: none;
+      }
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+      .info-cell {
+        border-right: none;
+        border-bottom: 1px solid var(--line);
+      }
+      .info-cell:last-child {
+        border-bottom: none;
+      }
+      .hours-wrap {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+      .profil-grid,
+      .vm-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 48px;
+      }
+      .footer-top {
+        grid-template-columns: 1fr 1fr;
+      }
+      .gallery-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-auto-rows: 200px;
+      }
+      .hero-main {
+        gap: 40px;
+      }
+    }
+
+    /* hero image area gets its own row so the stack keeps its size */
+    @media (max-width: 900px) {
+      .hero-main h1 {
+        flex: 1 1 100%;
+      }
+      .hero-image {
+        flex: 1 1 100%;
+        min-width: 0;
+        max-width: 560px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .wrap {
+        padding: 0 22px;
+      }
+      .hero {
+        padding-top: 120px;
+        min-height: auto;
+        padding-bottom: 44px;
+      }
+      .hero-bottom {
+        gap: 28px;
+      }
+      .hero-cta {
+        width: 100%;
+      }
+      .btn-gold, .btn-line {
+        flex: 1;
+        justify-content: center;
+      }
+      .hero-main h1 {
+        flex: 1 1 100%;
+        margin-bottom: 30px;
+      }
+      .hero-image {
+        flex: 1 1 100%;
+        min-width: 0;
+        max-width: 460px;
+        margin-bottom: 0;
+      }
+      .profil-fact {
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .profil-fact dd {
+        text-align: left;
+      }
+      .vm-item {
+        gap: 16px;
+      }
+      .section {
+        padding: 72px 0;
+      }
+      .section-top .right {
+        padding-top: 0;
+      }
+      .acc-body-inner {
+        padding-left: 8px;
+      }
+      .acc-head {
+        gap: 18px;
+        padding: 24px 0;
+      }
+      .acc-index {
+        min-width: 28px;
+      }
+      .hours-item {
+        flex-wrap: wrap;
+      }
+      .cta {
+        padding: 80px 0;
+      }
+      .cta-phone {
+        padding: 18px 28px;
+        width: 100%;
+        justify-content: center;
+      }
+      .footer-top {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 180px;
+        gap: 12px;
+      }
+      .gallery-item.wide {
+        grid-column: span 2;
+      }
+      .work-grid.pengerjaan {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+      }
+      .work-grid.pengerjaan .work-item {
+        aspect-ratio: 4 / 3;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-main h1 {
+        font-size: 2.5rem;
+      }
+      .nav-cta {
+        padding: 9px 14px;
+        font-size: 0.66rem;
+      }
+      .logo-text {
+        font-size: 0.85rem;
+      }
+      .logo-img {
+        width: 36px;
+        height: 36px;
+      }
+      .marquee-item {
+        padding: 0 20px;
+        gap: 20px;
+        font-size: 0.8rem;
+      }
+      .gallery-grid {
+        grid-template-columns: minmax(0, 1fr);
+        grid-auto-rows: 220px;
+      }
+      .gallery-item.wide,
+      .gallery-item.tall {
+        grid-column: span 1;
+        grid-row: span 1;
+      }
+      .wa-float {
+        right: 16px;
+        bottom: 16px;
+        width: 52px;
+        height: 52px;
+      }
+      .wa-float svg {
+        width: 26px;
+        height: 26px;
+      }
+    }
+
+    /* Hasil gallery holds portrait photos — keep tiles tall on small screens */
+    @media (max-width: 720px) {
+      .gallery-grid .work-item {
+        grid-row: span 2;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="wrap">
+      <a href="#" class="logo">
+        <span class="logo-img"><img src="assets/img/logo_raw.webp" alt="Guna Raya Interior"></span>
+        <div class="logo-text">
+          Guna Raya Mebel
+          <small>& Interior</small>
+        </div>
+      </a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#visi-misi">Visi Misi</a></li>
+          <li><a href="#layanan">Layanan</a></li>
+          <li><a href="#hasil">Galeri</a></li>
+          <li><a href="#pengerjaan">Pengerjaan</a></li>
+          <li><a href="#jam">Jam Buka</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+        <a href="https://wa.me/6281330749495" class="nav-cta">0813-3074-9495</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-mark">R</div>
+    <div class="wrap">
+      <span class="hero-tag">Mebel & Interior Design — Malang</span>
+      <div class="hero-main">
+        <h1>Design.<br>Made<br><span class="accent">to last.</span></h1>
+        <div class="hero-image">
+          <div class="hero-stack" id="heroStack">
+            <button
+              class="stack-card pos-left"
+              type="button"
+              data-title="Ruang Kafe — Interior"
+              data-index="02 / Hasil"
+              aria-label="Tampilkan gambar Ruang Kafe"
+            >
+              <img
+                src="assets/img/hasil/hasil-3.webp"
+                alt="Interior kafe dengan rak kayu berlampu dan meja custom"
+                loading="lazy"
+                decoding="async"
+              >
+            </button>
+            <button
+              class="stack-card pos-center"
+              type="button"
+              data-title="Kitchen Set — Custom"
+              data-index="01 / Hasil"
+              aria-label="Tampilkan gambar Kitchen Set"
+            >
+              <img
+                src="assets/img/hasil/hasil-1.webp"
+                alt="Kitchen set custom dengan kabinet gelap dan rak kayu terbuka"
+                loading="eager"
+              >
+            </button>
+            <button
+              class="stack-card pos-right"
+              type="button"
+              data-title="Kamar Tidur — Custom"
+              data-index="03 / Hasil"
+              aria-label="Tampilkan gambar Kamar Tidur"
+            >
+              <img
+                src="assets/img/hasil/hasil-6.webp"
+                alt="Kamar tidur dengan tempat tidur, kabinet atas, dan meja kerja custom"
+                loading="lazy"
+                decoding="async"
+              >
+            </button>
+          </div>
+          <div class="hero-image-caption" id="heroCaption" aria-live="polite">
+            <span id="heroCaptionTitle">Kitchen Set — Custom</span>
+            <span id="heroCaptionIndex">01 / Hasil</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <p class="hero-desc">
+          <strong>Guna Raya Mebel & Interior</strong> merancang dan membuat mebel custom serta solusi interior untuk hunian dan ruang usaha Anda. Dikerjakan dengan tangan, material pilihan, dan perhatian pada setiap detail.
+        </p>
+        <div class="hero-cta">
+          <a href="https://wa.me/6281330749495" class="btn-gold">
+            <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Konsultasi Gratis
+          </a>
+          <a href="#layanan" class="btn-line">
+            Layanan
+            <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span class="marquee-item">Custom Furniture</span>
+      <span class="marquee-item">Interior Design</span>
+      <span class="marquee-item">Kitchen Set</span>
+      <span class="marquee-item">Kamar Tidur</span>
+      <span class="marquee-item">Ruang Tamu</span>
+      <span class="marquee-item">Reno & Fit-out</span>
+      <span class="marquee-item">Custom Furniture</span>
+      <span class="marquee-item">Interior Design</span>
+      <span class="marquee-item">Kitchen Set</span>
+      <span class="marquee-item">Kamar Tidur</span>
+      <span class="marquee-item">Ruang Tamu</span>
+      <span class="marquee-item">Reno & Fit-out</span>
+    </div>
+  </div>
+
+  <!-- IMAGE SLIDER -->
+  <section class="slider">
+    <div class="mask t"><svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0 0H1440V50C1440 50 1200 100 720 100C240 100 0 50 0 50V0Z"/></svg></div>
+    <div class="track" id="sliderTrack"></div>
+    <div class="mask b"><svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0 100H1440V50C1440 50 1200 0 720 0C240 0 0 50 0 50V100Z"/></svg></div>
+  </section>
+
+  <!-- PROFIL PERUSAHAAN -->
+  <section class="section" id="profil">
+    <div class="wrap">
+      <div class="section-top">
+        <div class="left">
+          <span class="section-num">01 — Profil</span>
+          <h2>Profil<br><em>perusahaan.</em></h2>
+        </div>
+        <div class="right">
+          Workshop mebel custom dan jasa interior di Malang — dari desain, produksi, hingga pemasangan.
+        </div>
+      </div>
+
+      <div class="profil-grid">
+        <figure class="profil-figure">
+          <img
+            src="assets/img/profil_perusahaan.webp"
+            alt="Profil perusahaan Guna Raya Interior"
+            loading="lazy"
+          >
+          <figcaption>
+            <span>Workshop — Wagir, Malang</span>
+            <span>Produksi sendiri</span>
+          </figcaption>
+        </figure>
+
+        <div class="profil-body">
+          <p>
+            <strong>Guna Raya Mebel &amp; Interior</strong> adalah workshop mebel dan penyedia jasa interior
+            yang berlokasi di Wagir, Kabupaten Malang. Kami merancang dan membuat mebel custom — kitchen set,
+            kamar tidur, ruang keluarga, hingga interior kafe dan ruang usaha — langsung dari workshop kami sendiri.
+          </p>
+          <p>
+            Setiap proyek dimulai dari konsultasi dan pengukuran lokasi. Dari situ kami mengembangkan desain,
+            memilih material dan finishing, lalu mengerjakan sampai terpasang. Anda dipersilakan berkunjung
+            ke workshop untuk melihat prosesnya sebelum memutuskan.
+          </p>
+
+          <dl class="profil-facts">
+            <div class="profil-fact">
+              <dt>Lokasi</dt>
+              <dd>Wagir, Kabupaten Malang, Jawa Timur</dd>
+            </div>
+            <div class="profil-fact">
+              <dt>Fokus</dt>
+              <dd>Mebel custom &amp; desain interior</dd>
+            </div>
+            <div class="profil-fact">
+              <dt>Produksi</dt>
+              <dd>Dikerjakan di workshop sendiri</dd>
+            </div>
+            <div class="profil-fact">
+              <dt>Kunjungan</dt>
+              <dd>Senin – Sabtu, 08.00 – 17.00</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISI & MISI -->
+  <section class="section" id="visi-misi">
+    <div class="wrap">
+      <div class="section-top">
+        <div class="left">
+          <span class="section-num">02 — Visi &amp; Misi</span>
+          <h2>Visi &amp;<br><em>misi kami.</em></h2>
+        </div>
+        <div class="right">
+          Arah yang kami pegang setiap kali merancang dan mengerjakan sebuah ruang.
+        </div>
+      </div>
+
+      <div class="vm-grid">
+        <div class="vm-visi">
+          <span class="vm-label">Visi</span>
+          <p class="vm-statement">
+            Menjadi workshop mebel dan interior yang dipercaya di Malang Raya melalui kualitas pengerjaan,
+            material yang jujur, dan desain yang benar-benar nyaman dipakai sehari-hari.
+          </p>
+        </div>
+
+        <div class="vm-misi">
+          <span class="vm-label">Misi</span>
+          <ol class="vm-list">
+            <li class="vm-item">
+              <span class="vm-index">01</span>
+              <p>Merancang mebel dan interior yang sesuai dengan kebutuhan, ukuran, dan karakter ruang Anda.</p>
+            </li>
+            <li class="vm-item">
+              <span class="vm-index">02</span>
+              <p>Mengerjakan sendiri di workshop dengan material pilihan dan perhatian pada setiap detail.</p>
+            </li>
+            <li class="vm-item">
+              <span class="vm-index">03</span>
+              <p>Menjaga komunikasi yang terbuka sejak konsultasi, survei, hingga pemasangan.</p>
+            </li>
+            <li class="vm-item">
+              <span class="vm-index">04</span>
+              <p>Membuka workshop untuk dikunjungi, agar kualitas pengerjaan dapat dilihat langsung.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES ACCORDION -->
+  <section class="section" id="layanan">
+    <div class="wrap">
+      <div class="section-top">
+        <div class="left">
+          <span class="section-num">03 — Layanan</span>
+          <h2>Apa yang<br>kami <em>kerjakan.</em></h2>
+        </div>
+        <div class="right">
+          Klik setiap layanan untuk melihat detail. Setiap proyek dimulai dari konsultasi dan pengukuran lokasi.
+        </div>
+      </div>
+
+      <div class="accordion" id="accordion">
+        <div class="acc-item open">
+          <div class="acc-head">
+            <span class="acc-index">01</span>
+            <span class="acc-title">Ruang Tamu & Keluarga</span>
+            <span class="acc-icon">
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </div>
+          <div class="acc-body">
+            <div class="acc-body-inner">
+              Sofa custom, meja kopi, TV cabinet, rak buku, dan storage yang dirancang menyatu dengan proporsi ruang. Kami membantu memilih material, warna finishing, dan konfigurasi yang tepat untuk ruang keluarga Anda.
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <div class="acc-head">
+            <span class="acc-index">02</span>
+            <span class="acc-title">Kamar Tidur</span>
+            <span class="acc-icon">
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </div>
+          <div class="acc-body">
+            <div class="acc-body-inner">
+              Set tempat tidur, lemari pakaian, meja rias, dan nakas dengan tata ruang efisien. Fokus pada kenyamanan, sirkulasi, dan penyimpanan yang memadai untuk ruang pribadi yang tenang.
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <div class="acc-head">
+            <span class="acc-index">03</span>
+            <span class="acc-title">Dapur & Ruang Makan</span>
+            <span class="acc-icon">
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </div>
+          <div class="acc-body">
+            <div class="acc-body-inner">
+              Kitchen set custom dengan material tahan lembap, layout kerja yang ergonomis, dan finishing yang mudah dirawat. Termasuk kabinet, meja makan, dan area penyimpanan.
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <div class="acc-head">
+            <span class="acc-index">04</span>
+            <span class="acc-title">Interior Custom</span>
+            <span class="acc-icon">
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </div>
+          <div class="acc-body">
+            <div class="acc-body-inner">
+              Konsultasi dan desain interior menyeluruh — dari konsep, pemilihan material, hingga pengerjaan akhir. Cocok untuk rumah tinggal, kantor, kafe, dan ruang usaha yang membutuhkan identitas visual.
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <div class="acc-head">
+            <span class="acc-index">05</span>
+            <span class="acc-title">Furniture Retail</span>
+            <span class="acc-icon">
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </div>
+          <div class="acc-body">
+            <div class="acc-body-inner">
+              Pilihan mebel jadi yang siap dibawa pulang, dengan kualitas pengerjaan dan material yang tetap kami perhatikan detailnya. Tersedia berbagai ukuran dan finishing.
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <div class="acc-head">
+            <span class="acc-index">06</span>
+            <span class="acc-title">Renovasi & Fit-out</span>
+            <span class="acc-icon">
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </div>
+          <div class="acc-body">
+            <div class="acc-body-inner">
+              Pengerjaan interior untuk renovasi rumah, kantor, kafe, dan ruang usaha. Kami menangani pekerjaan kayu, partisi, plafon, dan elemen interior lainnya dengan pendekatan yang sama.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <!-- <section class="section" id="galeri">
+    <div class="wrap">
+      <div class="section-top">
+        <div class="left">
+          <span class="section-num">02 — Galeri</span>
+          <h2>Karya<br><em>terpilih.</em></h2>
+        </div>
+        <div class="right">
+          Beberapa contoh pengerjaan mebel dan interior dari workshop kami. Setiap proyek disesuaikan dengan kebutuhan ruang dan selera pemiliknya.
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item tall">
+          <img
+            src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80"
+            alt="Ruang tamu dengan sofa dan meja kayu"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Ruang Tamu</strong>
+            <span>Custom Sofa</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80"
+            alt="Kamar tidur dengan lemari custom"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Kamar Tidur</strong>
+            <span>Set Custom</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=80"
+            alt="Kitchen set dengan kabinet dan meja makan"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Kitchen Set</strong>
+            <span>Custom Layout</span>
+          </div>
+        </div>
+        <div class="gallery-item wide">
+          <img
+            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80"
+            alt="Interior ruang keluarga dengan pencahayaan hangat"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Ruang Keluarga</strong>
+            <span>Interior Custom</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=700&q=80"
+            alt="Meja kerja dan rak buku custom"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Ruang Kerja</strong>
+            <span>Storage Custom</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=700&q=80"
+            alt="Detail finishing kayu pada mebel custom"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Detail Finishing</strong>
+            <span>Handcrafted</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-note">
+        Ingin melihat lebih banyak? <a href="https://wa.me/6281330749495">Hubungi kami untuk portofolio lengkap</a>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- HASIL -->
+  <section class="section" id="hasil">
+    <div class="wrap">
+      <div class="section-top">
+        <div class="left">
+          <span class="section-num">04 — Galeri</span>
+          <h2>Hasil<br><em>kerja kami.</em></h2>
+        </div>
+        <div class="right">
+          Proyek yang telah selesai dikerjakan dan siap digunakan — kitchen set, kamar tidur, interior kafe, hingga ruang usaha. Dikerjakan dengan detail dan material pilihan.
+        </div>
+      </div>
+
+      <div class="gallery-grid dense">
+        <div class="gallery-item work-item tall">
+          <img
+            src="assets/img/hasil/hasil-1.webp"
+            alt="Kitchen set custom dengan kabinet gelap dan rak kayu terbuka"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Kitchen Set</strong>
+            <span>Custom</span>
+          </div>
+        </div>
+        <div class="gallery-item work-item">
+          <img
+            src="assets/img/hasil/hasil-2.webp"
+            alt="Lobi kantor dengan meja resepsionis marmer dan dinding panel kayu"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Lobi Kantor</strong>
+            <span>Fit-out</span>
+          </div>
+        </div>
+        <div class="gallery-item work-item">
+          <img
+            src="assets/img/hasil/hasil-3.webp"
+            alt="Interior kafe dengan rak kayu berlampu dan meja custom"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Ruang Kafe</strong>
+            <span>Interior Custom</span>
+          </div>
+        </div>
+        <div class="gallery-item work-item">
+          <img
+            src="assets/img/hasil/hasil-4.webp"
+            alt="Kafe dengan partisi rak terbuka, sofa booth, dan meja kayu"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Kafe &amp; Resto</strong>
+            <span>Furniture Custom</span>
+          </div>
+        </div>
+        <div class="gallery-item work-item wide">
+          <img
+            src="assets/img/hasil/hasil-5.webp"
+            alt="Kamar tidur dengan panel kayu, tempat tidur, lemari, dan meja kerja menghadap taman"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Kamar Tidur</strong>
+            <span>Interior Custom</span>
+          </div>
+        </div>
+        <div class="gallery-item work-item">
+          <img
+            src="assets/img/hasil/hasil-6.webp"
+            alt="Kamar tidur dengan tempat tidur, kabinet atas, dan meja kerja custom"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Kamar Tidur</strong>
+            <span>Set Custom</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-note">
+        Ingin melihat proyek lain? <a href="https://wa.me/6281330749495">Hubungi kami untuk portofolio lengkap</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PENGERJAAN -->
+  <section class="section" id="pengerjaan">
+    <div class="wrap">
+      <div class="section-top">
+        <div class="left">
+          <span class="section-num">05 — Pengerjaan</span>
+          <h2>Di balik<br><em>pengerjaan.</em></h2>
+        </div>
+        <div class="right">
+          Semua dikerjakan langsung di workshop kami — dari pemotongan material, perakitan, hingga finishing. Anda dipersilakan berkunjung untuk melihat prosesnya.
+        </div>
+      </div>
+
+      <div class="work-grid pengerjaan">
+        <div class="gallery-item work-item">
+          <img
+            src="assets/img/pengerjaan/pengerjaan-1.webp"
+            alt="Workshop kayu dilihat dari atas dengan tumpukan material"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Workshop</strong>
+            <span>Produksi</span>
+          </div>
+        </div>
+        <div class="gallery-item work-item">
+          <img
+            src="assets/img/pengerjaan/pengerjaan-2.webp"
+            alt="Area produksi dengan tumpukan plywood dan tim yang sedang bekerja"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Material</strong>
+            <span>Plywood</span>
+          </div>
+        </div>
+        <div class="gallery-item work-item">
+          <img
+            src="assets/img/pengerjaan/pengerjaan-3.webp"
+            alt="Tukang merakit panel kabinet di meja kerja workshop"
+            loading="lazy"
+          >
+          <div class="gallery-caption">
+            <strong>Perakitan</strong>
+            <span>Handcrafted</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-note">
+        Ingin melihat prosesnya langsung? <a href="#jam">Kunjungi workshop kami</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOURS -->
+  <section class="section" id="jam">
+    <div class="wrap">
+      <div class="hours-wrap">
+        <div class="hours-left">
+          <span class="section-num">06 — Jam Buka</span>
+          <h2>Datang<br><em>langsung.</em></h2>
+          <p>Kunjungi workshop dan showroom kami untuk melihat material, contoh pengerjaan, dan berdiskusi mengenai proyek Anda. Kami sarankan membuat janji terlebih dahulu.</p>
+          <a href="https://wa.me/6281330749495" class="btn-gold" style="font-size: 0.78rem; padding: 15px 28px;">
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Buat Janji Kunjungan
+          </a>
+        </div>
+
+        <div>
+          <div class="hours-list">
+            <div class="hours-item">
+              <span class="day"><span class="code">MON</span> Senin</span>
+              <span class="time">08.00 — 17.00</span>
+            </div>
+            <div class="hours-item">
+              <span class="day"><span class="code">TUE</span> Selasa</span>
+              <span class="time">08.00 — 17.00</span>
+            </div>
+            <div class="hours-item">
+              <span class="day"><span class="code">WED</span> Rabu</span>
+              <span class="time">08.00 — 17.00</span>
+            </div>
+            <div class="hours-item">
+              <span class="day"><span class="code">THU</span> Kamis</span>
+              <span class="time">08.00 — 17.00</span>
+            </div>
+            <div class="hours-item">
+              <span class="day"><span class="code">FRI</span> Jumat</span>
+              <span class="time">07.00 — 17.00</span>
+            </div>
+            <div class="hours-item">
+              <span class="day"><span class="code">SAT</span> Sabtu</span>
+              <span class="time">08.00 — 17.00</span>
+            </div>
+            <div class="hours-item">
+              <span class="day"><span class="code">SUN</span> Minggu</span>
+              <span class="time closed">Tutup</span>
+            </div>
+          </div>
+          <div class="hours-note">
+            <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            <span>Pada hari libur nasional, jam operasional dapat berbeda. Mohon konfirmasi terlebih dahulu melalui telepon.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="kontak">
+    <div class="wrap">
+      <div class="cta-label">Mulai Proyek Anda</div>
+      <h2>Siap membangun<br><em>ruang impian?</em></h2>
+      <p>Hubungi kami untuk konsultasi awal dan survei lokasi gratis. Kami akan membantu mewujudkan ruang yang sesuai dengan kebutuhan dan karakter Anda.</p>
+      <a href="https://wa.me/6281330749495" class="cta-phone">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        0813-3074-9495
+      </a>
+      <div class="cta-sub">Senin – Sabtu · 08.00–17.00 · Minggu Tutup</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">
+            Guna Raya Mebel
+            <span>& Interior</span>
+          </div>
+          <p class="footer-desc">Mebel dan interior custom yang dirancang untuk kenyamanan dan keindahan ruang hidup Anda. Dikerjakan dengan tangan, material pilihan, dan perhatian pada detail.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Lokasi</h4>
+          <p>
+            Jalan Kresna RT 25 RW 6<br>
+            Dusun Losari, Tulusayu<br>
+            Sidorahayu, Kec. Wagir<br>
+            Kabupaten Malang<br>
+            Jawa Timur 65158
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <p>
+            <a href="https://wa.me/6281330749495">0813-3074-9495</a><br>
+            <a href="https://maps.google.com/?q=Jalan+Kresna+rt+25+rw+6+Dusun+Losari,+Tulusayu,+Sidorahayu,+Wagir,+Malang" target="_blank" rel="noopener">Google Maps</a>
+          </p>
+          <h4 style="margin-top: 26px;">Social Media</h4>
+          <p>
+            <a href="https://instagram.com/rayamebel" target="_blank" rel="noopener">Instagram</a><br>
+            <a href="https://facebook.com/rayamebel" target="_blank" rel="noopener">Facebook</a><br>
+            <a href="https://wa.me/6281330749495" target="_blank" rel="noopener">WhatsApp</a><br>
+            <a href="https://tiktok.com/@rayamebel" target="_blank" rel="noopener">TikTok</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Raya Mebel & Interior</span>
+        <span>Malang · Jawa Timur · Indonesia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/6281330749495" class="wa-float" target="_blank" rel="noopener" aria-label="Hubungi kami via WhatsApp">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 40) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // Accordion functionality
+    const accItems = document.querySelectorAll('.acc-item');
+    accItems.forEach(item => {
+      const head = item.querySelector('.acc-head');
+      head.addEventListener('click', () => {
+        const isOpen = item.classList.contains('open');
+        // Close all
+        accItems.forEach(i => i.classList.remove('open'));
+        // Open clicked if it was closed
+        if (!isOpen) {
+          item.classList.add('open');
+        }
+      });
+    });
+
+    // Hero stacked carousel — click a side card to bring it to the front
+    const heroStack = document.getElementById('heroStack');
+    if (heroStack) {
+      const caption = document.getElementById('heroCaption');
+      const capTitle = document.getElementById('heroCaptionTitle');
+      const capIndex = document.getElementById('heroCaptionIndex');
+      let fadeTimer;
+
+      heroStack.querySelectorAll('.stack-card').forEach(card => {
+        card.addEventListener('click', () => {
+          if (card.classList.contains('pos-center')) return;
+
+          const center = heroStack.querySelector('.stack-card.pos-center');
+          const side = card.classList.contains('pos-left') ? 'pos-left' : 'pos-right';
+
+          // selected card moves to the top of the stack,
+          // the current main image drops behind it on that side
+          card.classList.remove(side);
+          card.classList.add('pos-center');
+          center.classList.remove('pos-center');
+          center.classList.add(side);
+
+          // caption follows the front image (quick fade)
+          clearTimeout(fadeTimer);
+          caption.classList.add('is-fading');
+          fadeTimer = setTimeout(() => {
+            capTitle.textContent = card.dataset.title;
+            capIndex.textContent = card.dataset.index;
+            caption.classList.remove('is-fading');
+          }, 200);
+        });
+      });
+    }
+
+    // Image slider (custom-spaces template) — slides from the hasil assets,
+    // drag to scroll, auto-advance, with edge masks fading the track
+    const sliderTrack = document.getElementById('sliderTrack');
+    if (sliderTrack) {
+      const sliderSlides = [
+        { src: 'assets/img/hasil/hasil-1.webp', alt: 'Kitchen set custom dengan kabinet gelap dan rak kayu terbuka' },
+        { src: 'assets/img/hasil/hasil-2.webp', alt: 'Lobi kantor dengan meja resepsionis marmer dan dinding panel kayu' },
+        { src: 'assets/img/hasil/hasil-3.webp', alt: 'Interior kafe dengan rak kayu berlampu dan meja custom' },
+        { src: 'assets/img/hasil/hasil-4.webp', alt: 'Kafe dengan partisi rak terbuka, sofa booth, dan meja kayu' },
+        { src: 'assets/img/hasil/hasil-5.webp', alt: 'Kamar tidur dengan panel kayu, tempat tidur, lemari, dan meja kerja menghadap taman' },
+        { src: 'assets/img/hasil/hasil-6.webp', alt: 'Kamar tidur dengan tempat tidur, kabinet atas, dan meja kerja custom' }
+      ];
+      const slideHtml = sliderSlides.concat(sliderSlides).map(s =>
+        '<div class="slide"><img src="' + s.src + '" alt="' + s.alt + '" loading="lazy" decoding="async"></div>'
+      ).join('');
+      sliderTrack.innerHTML = slideHtml;
+
+      let off = 0, vel = 0, drag = false, sx = 0, so = 0, lx = 0, lt = 0;
+      const SPEED = 0.8;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      sliderTrack.addEventListener('pointerdown', e => {
+        drag = true;
+        vel = 0;
+        sliderTrack.setPointerCapture(e.pointerId);
+        sx = lx = e.clientX;
+        so = off;
+        lt = performance.now();
+        sliderTrack.classList.add('drag');
+      });
+
+      sliderTrack.addEventListener('pointermove', e => {
+        if (!drag) return;
+        const n = performance.now(), dt = Math.max(n - lt, 1);
+        vel = (e.clientX - lx) / dt * 16;
+        lx = e.clientX;
+        lt = n;
+        off = so + (e.clientX - sx);
+      });
+
+      function sliderUp() {
+        drag = false;
+        sliderTrack.classList.remove('drag');
+      }
+      sliderTrack.addEventListener('pointerup', sliderUp);
+      sliderTrack.addEventListener('pointercancel', sliderUp);
+
+      function sliderTick() {
+        const h = sliderTrack.scrollWidth / 2;
+        if (!drag) {
+          if (Math.abs(vel) > 0.1) {
+            off += vel;
+            vel *= 0.95;
+          } else if (!reduceMotion) {
+            off -= SPEED;
+          }
+        }
+        if (off <= -h) off += h;
+        if (off > 0) off -= h;
+        sliderTrack.style.transform = 'translate3d(' + off + 'px,0,0)';
+        requestAnimationFrame(sliderTick);
+      }
+      requestAnimationFrame(sliderTick);
+    }
+  </script>
+
+</body>
+</html>
